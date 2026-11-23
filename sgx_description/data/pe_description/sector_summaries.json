@@ -2,9 +2,9 @@
   {
     "sector_name": "Consumer Non-Cyclicals",
     "company_count": 10,
-    "sector_pe_median": 10.0072140294999,
-    "sector_last_year_pe_median": 11.788018141610674,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 9.87152299139746,
+    "sector_last_year_pe_median": 12.12815374498533,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "lower",
     "below_sector_median_count": 4,
     "below_market_median_count": 7,
@@ -27,24 +27,24 @@
   {
     "sector_name": "Consumer Cyclicals",
     "company_count": 84,
-    "sector_pe_median": 11.1092918456956,
-    "sector_last_year_pe_median": 6.961673588016154,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 10.9861377052483,
+    "sector_last_year_pe_median": 7.040658277950116,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 9,
-    "below_market_median_count": 10,
+    "below_market_median_count": 11,
     "undervalued_companies": [
-      {
-        "symbol": "5JK.SI",
-        "company_name": "Hiap Hoe Ltd"
-      },
       {
         "symbol": "5UF.SI",
         "company_name": "Aspial Lifestyle Ltd"
       },
       {
-        "symbol": "B58.SI",
-        "company_name": "Banyan Tree Holdings Ltd"
+        "symbol": "5JK.SI",
+        "company_name": "Hiap Hoe Ltd"
+      },
+      {
+        "symbol": "T6I.SI",
+        "company_name": "ValueMax Group Ltd"
       }
     ],
     "excluded_symbols": []
@@ -52,9 +52,9 @@
   {
     "sector_name": "Transportation & Logistics",
     "company_count": 8,
-    "sector_pe_median": 18.3185431564155,
-    "sector_last_year_pe_median": 8.861384049256712,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 17.6021755506896,
+    "sector_last_year_pe_median": 8.731069724913251,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 1,
     "below_market_median_count": 1,
@@ -77,9 +77,9 @@
   {
     "sector_name": "Healthcare",
     "company_count": 40,
-    "sector_pe_median": 23.1190140481906,
-    "sector_last_year_pe_median": 3.0162969503487345,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 22.7110314454225,
+    "sector_last_year_pe_median": 3.159717748809576,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 4,
     "below_market_median_count": 2,
@@ -102,11 +102,11 @@
   {
     "sector_name": "Properties & Real Estate",
     "company_count": 51,
-    "sector_pe_median": 14.23147409290975,
-    "sector_last_year_pe_median": 10.964852812922416,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 11.9483999939437,
+    "sector_last_year_pe_median": 10.879460227666407,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
-    "below_sector_median_count": 8,
+    "below_sector_median_count": 7,
     "below_market_median_count": 8,
     "undervalued_companies": [
       {
@@ -114,12 +114,12 @@
         "company_name": "City Developments Ltd"
       },
       {
-        "symbol": "H78.SI",
-        "company_name": "Hongkong Land Holdings Ltd"
-      },
-      {
         "symbol": "S3N.SI",
         "company_name": "GRC Ltd"
+      },
+      {
+        "symbol": "H78.SI",
+        "company_name": "Hongkong Land Holdings Ltd"
       }
     ],
     "excluded_symbols": []
@@ -127,9 +127,9 @@
   {
     "sector_name": "Energy",
     "company_count": 23,
-    "sector_pe_median": 11.2143612198218,
-    "sector_last_year_pe_median": 7.069823249997911,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 10.4789932721092,
+    "sector_last_year_pe_median": 6.653951282557928,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 1,
     "below_market_median_count": 2,
@@ -152,9 +152,9 @@
   {
     "sector_name": "Utilities",
     "company_count": 13,
-    "sector_pe_median": 5.4492151127921,
-    "sector_last_year_pe_median": 0.03679006213605998,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 5.426119950887925,
+    "sector_last_year_pe_median": 0.026710570074025913,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 2,
     "below_market_median_count": 4,
@@ -177,9 +177,9 @@
   {
     "sector_name": "Consumer Defensive",
     "company_count": 30,
-    "sector_pe_median": 9.42751517954218,
-    "sector_last_year_pe_median": 6.173789414475399,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 9.55643264708767,
+    "sector_last_year_pe_median": 6.273278241745505,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 4,
     "below_market_median_count": 6,
@@ -202,12 +202,12 @@
   {
     "sector_name": "Financial Services",
     "company_count": 29,
-    "sector_pe_median": 14.0895625517239,
-    "sector_last_year_pe_median": 11.501573459362987,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 13.3607920788736,
+    "sector_last_year_pe_median": 11.311709386560308,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 5,
-    "below_market_median_count": 4,
+    "below_market_median_count": 5,
     "undervalued_companies": [
       {
         "symbol": "S35.SI",
@@ -227,9 +227,9 @@
   {
     "sector_name": "Communication Services",
     "company_count": 15,
-    "sector_pe_median": 6.04727212512751,
+    "sector_pe_median": 5.98856074464468,
     "sector_last_year_pe_median": 10.772022322661353,
-    "overall_pe_median": 13.0369465390335,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "lower",
     "below_sector_median_count": 0,
     "below_market_median_count": 1,
@@ -244,9 +244,9 @@
   {
     "sector_name": "Basic Materials",
     "company_count": 36,
-    "sector_pe_median": 10.84366896909,
-    "sector_last_year_pe_median": 6.21208910269818,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 10.3699164412211,
+    "sector_last_year_pe_median": 6.099142020497804,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 3,
     "below_market_median_count": 4,
@@ -269,24 +269,24 @@
   {
     "sector_name": "Infrastructures",
     "company_count": 7,
-    "sector_pe_median": 16.4652812022768,
-    "sector_last_year_pe_median": 14.226814677583347,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 18.486768036365753,
+    "sector_last_year_pe_median": 14.138449369080108,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 3,
-    "below_market_median_count": 2,
+    "below_market_median_count": 1,
     "undervalued_companies": [
       {
         "symbol": "BS6.SI",
         "company_name": "Yangzijiang Shipbuilding (Holdings) Ltd"
       },
       {
-        "symbol": "Z74.SI",
-        "company_name": "Singapore Telecommunications Ltd"
-      },
-      {
         "symbol": "C52.SI",
         "company_name": "ComfortDelGro Corp Ltd"
+      },
+      {
+        "symbol": "Z74.SI",
+        "company_name": "Singapore Telecommunications Ltd"
       }
     ],
     "excluded_symbols": []
@@ -294,12 +294,12 @@
   {
     "sector_name": "REIT",
     "company_count": 43,
-    "sector_pe_median": 13.2318286683417,
-    "sector_last_year_pe_median": 14.076722369975347,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 12.94137406224705,
+    "sector_last_year_pe_median": 13.89912380662392,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "lower",
     "below_sector_median_count": 14,
-    "below_market_median_count": 14,
+    "below_market_median_count": 13,
     "undervalued_companies": [
       {
         "symbol": "MXNU.SI",
@@ -319,9 +319,9 @@
   {
     "sector_name": "Industrials",
     "company_count": 130,
-    "sector_pe_median": 10.1401694978117,
-    "sector_last_year_pe_median": 8.461081081081081,
-    "overall_pe_median": 13.0369465390335,
+    "sector_pe_median": 10.3210275346511,
+    "sector_last_year_pe_median": 7.882545754957475,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 11,
     "below_market_median_count": 13,
@@ -343,25 +343,25 @@
   },
   {
     "sector_name": "Technology",
-    "company_count": 60,
-    "sector_pe_median": 21.0841350029794,
-    "sector_last_year_pe_median": 5.011290243105035,
-    "overall_pe_median": 13.0369465390335,
+    "company_count": 59,
+    "sector_pe_median": 20.682913250913302,
+    "sector_last_year_pe_median": 4.804338138805554,
+    "overall_pe_median": 12.6340451304552,
     "pe_status": "higher",
     "below_sector_median_count": 8,
-    "below_market_median_count": 4,
+    "below_market_median_count": 3,
     "undervalued_companies": [
       {
         "symbol": "PCT.SI",
         "company_name": "PC Partner Group Ltd"
       },
       {
-        "symbol": "AWZ.SI",
-        "company_name": "Multi-Chem Ltd"
-      },
-      {
         "symbol": "8AZ.SI",
         "company_name": "Aztech Global Ltd"
+      },
+      {
+        "symbol": "AWZ.SI",
+        "company_name": "Multi-Chem Ltd"
       }
     ],
     "excluded_symbols": []

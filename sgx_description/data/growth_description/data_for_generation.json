@@ -1,7 +1,7 @@
 {
   "Consumer Non-Cyclicals": {
-    "avg_annual_earning_growth": 0.345809054949156,
-    "avg_annual_revenue_growth": 0.0909942414234263,
+    "avg_annual_earning_growth": 0.338929504766261,
+    "avg_annual_revenue_growth": 0.0926064075064973,
     "companies": {
       "P8Z.SI": {
         "company_name": "Bumitama Agri Ltd",
@@ -56,8 +56,8 @@
     }
   },
   "Consumer Cyclicals": {
-    "avg_annual_earning_growth": -0.0846273690277041,
-    "avg_annual_revenue_growth": 0.137548053341566,
+    "avg_annual_earning_growth": -0.0878396266424672,
+    "avg_annual_revenue_growth": 0.137525976377126,
     "companies": {
       "533.SI": {
         "company_name": "ABR Holdings Ltd",
@@ -482,8 +482,8 @@
     }
   },
   "Transportation & Logistics": {
-    "avg_annual_earning_growth": 0.0193540027246418,
-    "avg_annual_revenue_growth": 0.0271018764251511,
+    "avg_annual_earning_growth": 0.0190335257627085,
+    "avg_annual_revenue_growth": 0.0271280545618735,
     "companies": {
       "BTJ.SI": {
         "company_name": "A-Sonic Aerospace Ltd",
@@ -528,8 +528,8 @@
     }
   },
   "Healthcare": {
-    "avg_annual_earning_growth": 0.251958643734203,
-    "avg_annual_revenue_growth": 0.0389481356842873,
+    "avg_annual_earning_growth": 0.251097916514777,
+    "avg_annual_revenue_growth": 0.0398784881622774,
     "companies": {
       "584.SI": {
         "company_name": "AJJ Medtech Holdings Ltd",
@@ -734,8 +734,8 @@
     }
   },
   "Properties & Real Estate": {
-    "avg_annual_earning_growth": 0.893848173642769,
-    "avg_annual_revenue_growth": 0.127826769489315,
+    "avg_annual_earning_growth": 0.899008040814777,
+    "avg_annual_revenue_growth": 0.122584518923808,
     "companies": {
       "1U8.SI": {
         "company_name": "1U8",
@@ -995,8 +995,8 @@
     }
   },
   "Energy": {
-    "avg_annual_earning_growth": 0.461799643919373,
-    "avg_annual_revenue_growth": 0.211170595279453,
+    "avg_annual_earning_growth": 0.465711870217894,
+    "avg_annual_revenue_growth": 0.212854679365613,
     "companies": {
       "5AU.SI": {
         "company_name": "AP Oil International Ltd",
@@ -1116,8 +1116,8 @@
     }
   },
   "Utilities": {
-    "avg_annual_earning_growth": 0.451508696240728,
-    "avg_annual_revenue_growth": -0.053477795001692,
+    "avg_annual_earning_growth": 0.425758934981573,
+    "avg_annual_revenue_growth": -0.0518474693691455,
     "companies": {
       "5CR.SI": {
         "company_name": "Asiatic Group (Holdings) Ltd",
@@ -1187,8 +1187,8 @@
     }
   },
   "Consumer Defensive": {
-    "avg_annual_earning_growth": 0.480345920581565,
-    "avg_annual_revenue_growth": 0.106907671954061,
+    "avg_annual_earning_growth": 0.475296665666676,
+    "avg_annual_revenue_growth": 0.107010419078398,
     "companies": {
       "BAC.SI": {
         "company_name": "Camsing Healthcare Ltd",
@@ -1343,8 +1343,8 @@
     }
   },
   "Financial Services": {
-    "avg_annual_earning_growth": 0.0224450338012446,
-    "avg_annual_revenue_growth": 0.0797185296217253,
+    "avg_annual_earning_growth": 0.0253264023731134,
+    "avg_annual_revenue_growth": 0.0820921931653562,
     "companies": {
       "HKB.SI": {
         "company_name": "AMTD IDEA Group",
@@ -1494,8 +1494,8 @@
     }
   },
   "Communication Services": {
-    "avg_annual_earning_growth": -1.10748130006757,
-    "avg_annual_revenue_growth": 0.0352983804576225,
+    "avg_annual_earning_growth": -1.04321313799423,
+    "avg_annual_revenue_growth": 0.0353619528139815,
     "companies": {
       "S7OU.SI": {
         "company_name": "Asian Pay Television Trust",
@@ -1575,8 +1575,8 @@
     }
   },
   "Basic Materials": {
-    "avg_annual_earning_growth": 10.2700582380471,
-    "avg_annual_revenue_growth": 0.08365180508396,
+    "avg_annual_earning_growth": 9.51872369543203,
+    "avg_annual_revenue_growth": 0.0769379334719686,
     "companies": {
       "541.SI": {
         "company_name": "Abundance International Ltd",
@@ -1761,8 +1761,8 @@
     }
   },
   "Infrastructures": {
-    "avg_annual_earning_growth": 2.98834913853518,
-    "avg_annual_revenue_growth": 0.02934245302161,
+    "avg_annual_earning_growth": 3.00691158478749,
+    "avg_annual_revenue_growth": 0.0285132309520118,
     "companies": {
       "C52.SI": {
         "company_name": "ComfortDelGro Corp Ltd",
@@ -1784,15 +1784,15 @@
         "earnings_growth": 0.21017971795459756,
         "revenue_growth": 0.1427146470020857
       },
-      "Z77.SI": {
-        "company_name": "Singapore Telecommunications Ltd",
-        "earnings_growth": 0.3954547717429183,
-        "revenue_growth": 0.008094103675217904
-      },
       "Z74.SI": {
         "company_name": "Singapore Telecommunications Ltd",
         "earnings_growth": 0.3916443252904379,
         "revenue_growth": -0.00835836671117045
+      },
+      "Z77.SI": {
+        "company_name": "Singapore Telecommunications Ltd",
+        "earnings_growth": 0.3954547717429183,
+        "revenue_growth": 0.008094103675217904
       },
       "BS6.SI": {
         "company_name": "Yangzijiang Shipbuilding (Holdings) Ltd",
@@ -1802,8 +1802,8 @@
     }
   },
   "REIT": {
-    "avg_annual_earning_growth": 0.383857949871546,
-    "avg_annual_revenue_growth": 0.0456403694533191,
+    "avg_annual_earning_growth": 0.380448181433835,
+    "avg_annual_revenue_growth": 0.0460382540957368,
     "companies": {
       "O5RU.SI": {
         "company_name": "AIMS APAC REIT",
@@ -1875,15 +1875,15 @@
         "earnings_growth": -1.0378370346355432,
         "revenue_growth": 0.20372249692311015
       },
-      "MENU.SI": {
-        "company_name": "Elite UK REIT",
-        "earnings_growth": null,
-        "revenue_growth": null
-      },
       "MXNU.SI": {
         "company_name": "Elite UK REIT",
         "earnings_growth": -0.3148168057857474,
         "revenue_growth": -0.007444403341650342
+      },
+      "MENU.SI": {
+        "company_name": "Elite UK REIT",
+        "earnings_growth": null,
+        "revenue_growth": null
       },
       "Q5T.SI": {
         "company_name": "Far East Hospitality Trust",
@@ -1905,12 +1905,12 @@
         "earnings_growth": 0.3900898152855448,
         "revenue_growth": 0.055548341743643016
       },
-      "UD1U.SI": {
+      "8U7U.SI": {
         "company_name": "IREIT Global",
         "earnings_growth": -8.822018465507039,
         "revenue_growth": -0.28942743914833424
       },
-      "8U7U.SI": {
+      "UD1U.SI": {
         "company_name": "IREIT Global",
         "earnings_growth": -8.822018465507039,
         "revenue_growth": -0.28942743914833424
@@ -1990,15 +1990,15 @@
         "earnings_growth": -0.17916042667744692,
         "revenue_growth": 0.002066664237338428
       },
-      "SEB.SI": {
-        "company_name": "Stoneweg Europe Stapled Trust",
-        "earnings_growth": 1.463628213806183,
-        "revenue_growth": 0.07325120195704239
-      },
       "SET.SI": {
         "company_name": "Stoneweg Europe Stapled Trust",
         "earnings_growth": 1.3717548239791584,
         "revenue_growth": 0.07325120195704259
+      },
+      "SEB.SI": {
+        "company_name": "Stoneweg Europe Stapled Trust",
+        "earnings_growth": 1.463628213806183,
+        "revenue_growth": 0.07325120195704239
       },
       "T82U.SI": {
         "company_name": "Suntec Real Estate Investment Trust",
@@ -2023,8 +2023,8 @@
     }
   },
   "Industrials": {
-    "avg_annual_earning_growth": 0.684735887455762,
-    "avg_annual_revenue_growth": 0.02082828209769,
+    "avg_annual_earning_growth": 0.731751929564191,
+    "avg_annual_revenue_growth": 0.0181401092785732,
     "companies": {
       "9DC.SI": {
         "company_name": "9DC",
@@ -2679,8 +2679,8 @@
     }
   },
   "Technology": {
-    "avg_annual_earning_growth": 0.525339776876474,
-    "avg_annual_revenue_growth": 0.150265388124262,
+    "avg_annual_earning_growth": 0.530285614945323,
+    "avg_annual_revenue_growth": 0.150037233660243,
     "companies": {
       "LVR.SI": {
         "company_name": "17LIVE Group Ltd",
@@ -2692,12 +2692,12 @@
         "earnings_growth": 0.3146279885731177,
         "revenue_growth": -0.07243156257074199
       },
-      "AWX.SI": {
+      "XWA.SI": {
         "company_name": "AEM Holdings Ltd",
         "earnings_growth": 0.4819898583668473,
         "revenue_growth": 0.04975684130280487
       },
-      "XWA.SI": {
+      "AWX.SI": {
         "company_name": "AEM Holdings Ltd",
         "earnings_growth": 0.4819898583668473,
         "revenue_growth": 0.04975684130280487
@@ -2711,11 +2711,6 @@
         "company_name": "Addvalue Technologies Ltd",
         "earnings_growth": 1.3829389993711274,
         "revenue_growth": 0.5399692158419842
-      },
-      "WJ9.SI": {
-        "company_name": "Advanced Systems Automation Ltd",
-        "earnings_growth": -0.18134034165571616,
-        "revenue_growth": -0.0758186255036604
       },
       "RCU.SI": {
         "company_name": "Assurance Healthcare Ltd",
