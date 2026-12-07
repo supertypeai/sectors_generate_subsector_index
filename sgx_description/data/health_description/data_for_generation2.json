@@ -2,31 +2,31 @@
   {
     "Consumer Non-Cyclicals": {
       "P8Z.SI": {
-        "market_cap": 2843996232,
-        "close_30d": 1.64,
-        "close_today": 1.25,
-        "return_30d": -23.78,
+        "market_cap": 2514508863,
+        "close_30d": 1.45,
+        "close_today": 1.23,
+        "return_30d": -15.17,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "TCPD.SI": {
         "market_cap": null,
         "close_30d": 1.67,
-        "close_today": 1.91,
-        "return_30d": 14.37,
+        "close_today": 1.92,
+        "return_30d": 14.97,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "D01.SI": {
-        "market_cap": 6117768929,
-        "close_30d": 4.551935,
-        "close_today": 4.500355,
-        "return_30d": -1.13,
+        "market_cap": 6496000599,
+        "close_30d": 4.8525,
+        "close_today": 4.623864,
+        "return_30d": -4.71,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "EMI.SI": {
-        "market_cap": 4804455921,
+        "market_cap": 4791928310,
         "close_30d": 0.31,
         "close_today": 0.31,
         "return_30d": 0.0,
@@ -34,132 +34,132 @@
         "exclusion_reason": null
       },
       "EB5.SI": {
-        "market_cap": 5697158029,
-        "close_30d": 3.68,
-        "close_today": 2.82,
-        "return_30d": -23.37,
+        "market_cap": 4443164007,
+        "close_30d": 2.87,
+        "close_today": 2.79,
+        "return_30d": -2.79,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "E5H.SI": {
         "market_cap": 3487460090,
         "close_30d": 0.275,
-        "close_today": 0.255,
-        "return_30d": -7.27,
+        "close_today": 0.26,
+        "return_30d": -5.45,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "VC2.SI": {
-        "market_cap": 3375178520,
-        "close_30d": 0.895,
-        "close_today": 0.785,
-        "return_30d": -12.29,
+        "market_cap": 3299755536,
+        "close_30d": 0.875,
+        "close_today": 0.755,
+        "return_30d": -13.71,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "OV8.SI": {
-        "market_cap": 4270045080,
-        "close_30d": 2.84,
-        "close_today": 2.22,
-        "return_30d": -21.83,
+        "market_cap": 3638559540,
+        "close_30d": 2.42,
+        "close_today": 2.18,
+        "return_30d": -9.92,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Y92.SI": {
-        "market_cap": 10429649749,
-        "close_30d": 0.415,
-        "close_today": 0.425,
-        "return_30d": 2.41,
+        "market_cap": 10806625041,
+        "close_30d": 0.43,
+        "close_today": 0.42,
+        "return_30d": -2.33,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "F34.SI": {
-        "market_cap": 20418716649,
-        "close_30d": 3.27,
-        "close_today": 2.86,
-        "return_30d": -12.54,
+        "market_cap": 18482997333,
+        "close_30d": 2.96,
+        "close_today": 2.77,
+        "return_30d": -6.42,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -9.78
+      "sector_median": -5.08
     }
   },
   {
     "Consumer Cyclicals": {
       "533.SI": {
-        "market_cap": 78388336,
+        "market_cap": 82408250,
         "close_30d": 0.39,
-        "close_today": 0.38,
-        "return_30d": -2.56,
+        "close_today": 0.39,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AYV.SI": {
         "market_cap": 2746936,
         "close_30d": 0.054,
-        "close_today": 0.024,
-        "return_30d": -55.56,
+        "close_today": 0.031,
+        "return_30d": -42.59,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "A30.SI": {
-        "market_cap": 347215380,
-        "close_30d": 0.154,
-        "close_today": 0.145,
-        "return_30d": -5.84,
-        "excluded_from_aggregate": false,
-        "exclusion_reason": null
-      },
-      "5UF.SI": {
-        "market_cap": 629231525,
-        "close_30d": 0.305,
-        "close_today": 0.305,
+        "market_cap": 344960734,
+        "close_30d": 0.153,
+        "close_today": 0.153,
         "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
+      "5UF.SI": {
+        "market_cap": 587970441,
+        "close_30d": 0.285,
+        "close_today": 0.305,
+        "return_30d": 7.02,
+        "excluded_from_aggregate": false,
+        "exclusion_reason": null
+      },
       "B58.SI": {
-        "market_cap": 316690500,
-        "close_30d": 0.365,
-        "close_today": 0.415,
-        "return_30d": 13.7,
+        "market_cap": 303675822,
+        "close_30d": 0.35,
+        "close_today": 0.445,
+        "return_30d": 27.14,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "B28.SI": {
         "market_cap": 361365271,
-        "close_30d": 0.895,
+        "close_30d": 0.9,
         "close_today": 0.83,
-        "return_30d": -7.26,
+        "return_30d": -7.78,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "9I7.SI": {
-        "market_cap": 45779176,
-        "close_30d": 0.101,
-        "close_today": 0.094,
-        "return_30d": -6.93,
+        "market_cap": 42606362,
+        "close_30d": 0.094,
+        "close_today": 0.092,
+        "return_30d": -2.13,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "C04.SI": {
-        "market_cap": 25558831,
-        "close_30d": 0.093,
-        "close_today": 0.076,
-        "return_30d": -18.28,
+        "market_cap": 24734352,
+        "close_30d": 0.09,
+        "close_today": 0.08,
+        "return_30d": -11.11,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "OU8.SI": {
-        "market_cap": 1050973280,
-        "close_30d": 1.25,
-        "close_today": 1.22,
-        "return_30d": -2.4,
+        "market_cap": 1067788852,
+        "close_30d": 1.27,
+        "close_today": 1.25,
+        "return_30d": -1.57,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "UIX.SI": {
-        "market_cap": 37680478,
+        "market_cap": 36705853,
         "close_30d": 0.06,
         "close_today": 0.06,
         "return_30d": 0.0,
@@ -175,33 +175,33 @@
         "exclusion_reason": null
       },
       "C41.SI": {
-        "market_cap": 675559933,
-        "close_30d": 4.08,
-        "close_today": 4.03,
-        "return_30d": -1.23,
+        "market_cap": 662313660,
+        "close_30d": 4.0,
+        "close_today": 4.1,
+        "return_30d": 2.5,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5SO.SI": {
-        "market_cap": 67099216,
-        "close_30d": 0.056,
-        "close_today": 0.063,
-        "return_30d": 12.5,
+        "market_cap": 61108214,
+        "close_30d": 0.051,
+        "close_today": 0.06,
+        "return_30d": 17.65,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5G1.SI": {
         "market_cap": 7284129,
         "close_30d": 0.024,
-        "close_today": 0.021,
-        "return_30d": -12.5,
+        "close_today": 0.022,
+        "return_30d": -8.33,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "F10.SI": {
-        "market_cap": 8047883,
-        "close_30d": 0.006,
-        "close_today": 0.007,
+        "market_cap": 10730511,
+        "close_30d": 0.008,
+        "close_today": 0.006,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
@@ -215,57 +215,57 @@
         "exclusion_reason": null
       },
       "AWK.SI": {
-        "market_cap": 9114363,
-        "close_30d": 0.445,
+        "market_cap": 8807137,
+        "close_30d": 0.43,
         "close_today": 0.47,
-        "return_30d": 5.62,
+        "return_30d": 9.3,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "43A.SI": {
-        "market_cap": 42484830,
-        "close_30d": 0.037,
+        "market_cap": 44781308,
+        "close_30d": 0.039,
         "close_today": 0.03,
-        "return_30d": -18.92,
+        "return_30d": -23.08,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "G13.SI": {
-        "market_cap": 7117548941,
-        "close_30d": 0.59,
-        "close_today": 0.535,
-        "return_30d": -9.32,
+        "market_cap": 7298503575,
+        "close_30d": 0.605,
+        "close_today": 0.515,
+        "return_30d": -14.88,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "G50.SI": {
-        "market_cap": 156731105,
-        "close_30d": 0.84,
-        "close_today": 0.765,
-        "return_30d": -8.93,
+        "market_cap": 154865258,
+        "close_30d": 0.83,
+        "close_today": 0.78,
+        "return_30d": -6.02,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5AI.SI": {
         "market_cap": 21485374,
         "close_30d": 0.009,
-        "close_today": 0.008,
+        "close_today": 0.009,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AVX.SI": {
-        "market_cap": 30992061,
-        "close_30d": 0.33,
-        "close_today": 0.235,
-        "return_30d": -28.79,
+        "market_cap": 25826717,
+        "close_30d": 0.275,
+        "close_today": 0.255,
+        "return_30d": -7.27,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "504.SI": {
         "market_cap": 22262966,
         "close_30d": 0.004,
-        "close_today": 0.004,
+        "close_today": 0.003,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
@@ -279,7 +279,7 @@
         "exclusion_reason": null
       },
       "HLS.SI": {
-        "market_cap": 171433067,
+        "market_cap": 174267338,
         "close_30d": 0.24,
         "close_today": 0.07,
         "return_30d": -70.83,
@@ -287,58 +287,58 @@
         "exclusion_reason": null
       },
       "5JK.SI": {
-        "market_cap": 249395496,
-        "close_30d": 0.53,
+        "market_cap": 242337133,
+        "close_30d": 0.515,
         "close_today": 0.465,
-        "return_30d": -12.26,
+        "return_30d": -9.71,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "H22.SI": {
-        "market_cap": 1907569580,
-        "close_30d": 2.39,
-        "close_today": 1.86,
-        "return_30d": -22.18,
+        "market_cap": 1795829103,
+        "close_30d": 2.25,
+        "close_today": 1.8,
+        "return_30d": -20.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "H18.SI": {
-        "market_cap": 517598303,
-        "close_30d": 0.7,
-        "close_today": 0.66,
-        "return_30d": -5.71,
+        "market_cap": 510204042,
+        "close_30d": 0.69,
+        "close_today": 0.7,
+        "return_30d": 1.45,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "H15.SI": {
-        "market_cap": 2691536001,
-        "close_30d": 5.07,
-        "close_today": 5.0,
-        "return_30d": -1.38,
+        "market_cap": 2643757255,
+        "close_30d": 4.98,
+        "close_today": 5.06,
+        "return_30d": 1.61,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "H12.SI": {
-        "market_cap": 243129600,
-        "close_30d": 2.01,
-        "close_today": 1.97,
-        "return_30d": -1.99,
+        "market_cap": 241920000,
+        "close_30d": 2.0,
+        "close_today": 2.01,
+        "return_30d": 0.5,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5OI.SI": {
-        "market_cap": 17021247,
-        "close_30d": 0.098,
+        "market_cap": 19973913,
+        "close_30d": 0.115,
         "close_today": 0.18,
-        "return_30d": 83.67,
+        "return_30d": 56.52,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "42R.SI": {
         "market_cap": 162422726,
         "close_30d": 0.27,
-        "close_today": 0.24,
-        "return_30d": -11.11,
+        "close_today": 0.235,
+        "return_30d": -12.96,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -351,26 +351,26 @@
         "exclusion_reason": null
       },
       "1A0.SI": {
-        "market_cap": 10508238,
-        "close_30d": 0.045,
-        "close_today": 0.047,
-        "return_30d": 4.44,
+        "market_cap": 13861719,
+        "close_30d": 0.054,
+        "close_today": 0.068,
+        "return_30d": 25.93,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1D0.SI": {
-        "market_cap": 448160477,
-        "close_30d": 0.36,
+        "market_cap": 454384928,
+        "close_30d": 0.365,
         "close_today": 0.355,
-        "return_30d": -1.39,
+        "return_30d": -2.74,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BJZ.SI": {
-        "market_cap": 23277458,
-        "close_30d": 0.28,
+        "market_cap": 24940134,
+        "close_30d": 0.3,
         "close_today": 0.28,
-        "return_30d": 0.0,
+        "return_30d": -6.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -391,10 +391,10 @@
         "exclusion_reason": null
       },
       "5OX.SI": {
-        "market_cap": 5341487,
-        "close_30d": 0.016,
+        "market_cap": 6009173,
+        "close_30d": 0.018,
         "close_today": 0.012,
-        "return_30d": -25.0,
+        "return_30d": -33.33,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -407,50 +407,50 @@
         "exclusion_reason": null
       },
       "M01.SI": {
-        "market_cap": 289812555,
-        "close_30d": 0.35,
+        "market_cap": 277392017,
+        "close_30d": 0.335,
         "close_today": 0.36,
-        "return_30d": 2.86,
+        "return_30d": 7.46,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5WJ.SI": {
-        "market_cap": 573259234,
-        "close_30d": 0.45,
-        "close_today": 0.51,
-        "return_30d": 13.33,
+        "market_cap": 547781046,
+        "close_30d": 0.43,
+        "close_today": 0.49,
+        "return_30d": 13.95,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "NIO.SI": {
-        "market_cap": 10312395437,
-        "close_30d": 4.268245,
-        "close_today": 3.71376,
-        "return_30d": -12.99,
+        "market_cap": 10232339202,
+        "close_30d": 4.17962,
+        "close_today": 3.36752,
+        "return_30d": -19.43,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "N08.SI": {
-        "market_cap": 85526766,
-        "close_30d": 0.195,
+        "market_cap": 87281161,
+        "close_30d": 0.199,
         "close_today": 0.197,
-        "return_30d": 1.03,
+        "return_30d": -1.01,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "543.SI": {
-        "market_cap": 19060540,
-        "close_30d": 0.186,
-        "close_today": 0.131,
-        "return_30d": -29.57,
+        "market_cap": 17933304,
+        "close_30d": 0.175,
+        "close_today": 0.145,
+        "return_30d": -17.14,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5ML.SI": {
-        "market_cap": 143222146,
-        "close_30d": 1.18,
-        "close_today": 1.19,
-        "return_30d": 0.85,
+        "market_cap": 144435893,
+        "close_30d": 1.19,
+        "close_today": 1.16,
+        "return_30d": -2.52,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -463,26 +463,26 @@
         "exclusion_reason": null
       },
       "DM0.SI": {
-        "market_cap": 223571747,
-        "close_30d": 0.41,
+        "market_cap": 209939324,
+        "close_30d": 0.385,
         "close_today": 0.39,
-        "return_30d": -4.88,
+        "return_30d": 1.3,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "O9E.SI": {
-        "market_cap": 57946800,
-        "close_30d": 0.086,
-        "close_today": 0.07,
-        "return_30d": -18.6,
+        "market_cap": 56599200,
+        "close_30d": 0.084,
+        "close_today": 0.069,
+        "return_30d": -17.86,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "596.SI": {
-        "market_cap": 24394443,
-        "close_30d": 0.017,
+        "market_cap": 25829410,
+        "close_30d": 0.018,
         "close_today": 0.016,
-        "return_30d": -5.88,
+        "return_30d": -11.11,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -495,26 +495,26 @@
         "exclusion_reason": null
       },
       "PPC.SI": {
-        "market_cap": 120447594,
-        "close_30d": 0.075,
-        "close_today": 0.084,
-        "return_30d": 12.0,
+        "market_cap": 134901306,
+        "close_30d": 0.084,
+        "close_today": 0.078,
+        "return_30d": -7.14,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5HH.SI": {
-        "market_cap": 14909233,
-        "close_30d": 0.018,
-        "close_today": 0.013,
-        "return_30d": -27.78,
+        "market_cap": 14080942,
+        "close_30d": 0.017,
+        "close_today": 0.014,
+        "return_30d": -17.65,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BCV.SI": {
-        "market_cap": 10785014,
-        "close_30d": 0.095,
+        "market_cap": 12487911,
+        "close_30d": 0.11,
         "close_today": 0.11,
-        "return_30d": 15.79,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -527,10 +527,10 @@
         "exclusion_reason": null
       },
       "BHU.SI": {
-        "market_cap": 72810999,
-        "close_30d": 0.82,
-        "close_today": 0.85,
-        "return_30d": 3.66,
+        "market_cap": 79026572,
+        "close_30d": 0.89,
+        "close_today": 0.82,
+        "return_30d": -7.87,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -543,10 +543,10 @@
         "exclusion_reason": null
       },
       "S07.SI": {
-        "market_cap": 2193913777,
-        "close_30d": 0.612312,
-        "close_today": 0.630418,
-        "return_30d": 2.96,
+        "market_cap": 2277011053,
+        "close_30d": 0.657098,
+        "close_today": 0.634752,
+        "return_30d": -3.4,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -561,104 +561,104 @@
       "5LE.SI": {
         "market_cap": 28182700,
         "close_30d": 0.019,
-        "close_today": 0.014,
-        "return_30d": -26.32,
+        "close_today": 0.02,
+        "return_30d": 5.26,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5KI.SI": {
-        "market_cap": 9217814,
-        "close_30d": 0.033,
-        "close_today": 0.026,
-        "return_30d": -21.21,
+        "market_cap": 8100503,
+        "close_30d": 0.029,
+        "close_today": 0.02,
+        "return_30d": -31.03,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BQP.SI": {
         "market_cap": 23205324,
         "close_30d": 0.325,
-        "close_today": 0.325,
-        "return_30d": 0.0,
+        "close_today": 0.33,
+        "return_30d": 1.54,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "H07.SI": {
         "market_cap": 672090266,
         "close_30d": 0.45,
-        "close_today": 0.47,
-        "return_30d": 4.44,
+        "close_today": 0.48,
+        "return_30d": 6.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S29.SI": {
-        "market_cap": 44866000,
-        "close_30d": 0.189,
+        "market_cap": 46290317,
+        "close_30d": 0.195,
         "close_today": 0.185,
-        "return_30d": -2.12,
+        "return_30d": -5.13,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S85.SI": {
-        "market_cap": 248012228,
-        "close_30d": 0.295,
-        "close_today": 0.27,
-        "return_30d": -8.47,
+        "market_cap": 243736155,
+        "close_30d": 0.285,
+        "close_today": 0.275,
+        "return_30d": -3.51,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "KUH.SI": {
-        "market_cap": 7058701,
-        "close_30d": 0.152,
+        "market_cap": 7198017,
+        "close_30d": 0.155,
         "close_today": 0.153,
-        "return_30d": 0.66,
+        "return_30d": -1.29,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "42L.SI": {
-        "market_cap": 105727734,
-        "close_30d": 0.189,
-        "close_today": 0.176,
-        "return_30d": -6.88,
+        "market_cap": 103490110,
+        "close_30d": 0.185,
+        "close_today": 0.175,
+        "return_30d": -5.41,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "T15.SI": {
-        "market_cap": 486286603,
-        "close_30d": 0.250192,
-        "close_today": 0.194228,
-        "return_30d": -22.37,
+        "market_cap": 469570098,
+        "close_30d": 0.216281,
+        "close_today": 0.195054,
+        "return_30d": -9.81,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "T12.SI": {
         "market_cap": 150912000,
         "close_30d": 0.96,
-        "close_today": 0.925,
-        "return_30d": -3.65,
+        "close_today": 0.905,
+        "return_30d": -5.73,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AWI.SI": {
-        "market_cap": 203797148,
-        "close_30d": 1.34,
-        "close_today": 1.59,
-        "return_30d": 18.66,
+        "market_cap": 202276273,
+        "close_30d": 1.33,
+        "close_today": 1.62,
+        "return_30d": 21.8,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AGS.SI": {
-        "market_cap": 1687487986,
-        "close_30d": 2.66,
-        "close_today": 2.86,
-        "return_30d": 7.52,
+        "market_cap": 1719207685,
+        "close_30d": 2.71,
+        "close_today": 2.77,
+        "return_30d": 2.21,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "VI2.SI": {
         "market_cap": 11089540,
         "close_30d": 0.012,
-        "close_today": 0.013,
-        "return_30d": 8.33,
+        "close_today": 0.012,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -680,40 +680,40 @@
       },
       "1F2.SI": {
         "market_cap": 131717904,
-        "close_30d": 0.42,
-        "close_today": 0.425,
-        "return_30d": 1.19,
+        "close_30d": 0.415,
+        "close_today": 0.43,
+        "return_30d": 3.61,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "T6I.SI": {
-        "market_cap": 809687075,
-        "close_30d": 0.855,
-        "close_today": 0.795,
-        "return_30d": -7.02,
+        "market_cap": 800217050,
+        "close_30d": 0.845,
+        "close_today": 0.785,
+        "return_30d": -7.1,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "WJP.SI": {
-        "market_cap": 613402640,
-        "close_30d": 1.73,
-        "close_today": 1.73,
-        "return_30d": 0.0,
+        "market_cap": 631131040,
+        "close_30d": 1.78,
+        "close_today": 1.72,
+        "return_30d": -3.37,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "VIN.SI": {
         "market_cap": 26222222,
         "close_30d": 0.2,
-        "close_today": 0.146,
-        "return_30d": -27.0,
+        "close_today": 0.17,
+        "return_30d": -15.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "WNH.SI": {
         "market_cap": 14017518,
         "close_30d": 0.005,
-        "close_today": 0.005,
+        "close_today": 0.004,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
@@ -727,10 +727,10 @@
         "exclusion_reason": null
       },
       "BPF.SI": {
-        "market_cap": 106525181,
-        "close_30d": 0.365,
+        "market_cap": 107984430,
+        "close_30d": 0.37,
         "close_today": 0.35,
-        "return_30d": -4.11,
+        "return_30d": -5.41,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -743,10 +743,10 @@
         "exclusion_reason": null
       },
       "5SR.SI": {
-        "market_cap": 80484348,
-        "close_30d": 0.42,
+        "market_cap": 67070290,
+        "close_30d": 0.35,
         "close_today": 0.35,
-        "return_30d": -16.67,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -756,24 +756,24 @@
   {
     "Transportation & Logistics": {
       "BTJ.SI": {
-        "market_cap": 54559961,
-        "close_30d": 0.545,
+        "market_cap": 52057210,
+        "close_30d": 0.52,
         "close_today": 0.525,
-        "return_30d": -3.67,
+        "return_30d": 0.96,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "CIN.SI": {
-        "market_cap": 21471914,
+        "market_cap": 22154094,
         "close_30d": 0.016,
-        "close_today": 0.016,
-        "return_30d": 0.0,
+        "close_today": 0.017,
+        "return_30d": 6.25,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "R14.SI": {
-        "market_cap": 30406881,
-        "close_30d": 0.008,
+        "market_cap": 26606021,
+        "close_30d": 0.007,
         "close_today": 0.008,
         "return_30d": null,
         "excluded_from_aggregate": false,
@@ -782,8 +782,8 @@
       "S61.SI": {
         "market_cap": 1105364841,
         "close_30d": 3.53,
-        "close_today": 3.4,
-        "return_30d": -3.68,
+        "close_today": 3.35,
+        "return_30d": -5.1,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -796,63 +796,63 @@
         "exclusion_reason": null
       },
       "S56.SI": {
-        "market_cap": 476163806,
-        "close_30d": 0.885,
-        "close_today": 0.815,
-        "return_30d": -7.91,
+        "market_cap": 473473615,
+        "close_30d": 0.88,
+        "close_today": 0.805,
+        "return_30d": -8.52,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "C6L.SI": {
-        "market_cap": 20877285840,
-        "close_30d": 6.62,
-        "close_today": 6.83,
-        "return_30d": 3.17,
+        "market_cap": 21476482865,
+        "close_30d": 6.81,
+        "close_today": 6.44,
+        "return_30d": -5.43,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S19.SI": {
-        "market_cap": 107565934,
-        "close_30d": 0.265,
-        "close_today": 0.3,
-        "return_30d": 13.21,
+        "market_cap": 109595480,
+        "close_30d": 0.27,
+        "close_today": 0.285,
+        "return_30d": 5.56,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -1.83
+      "sector_median": -2.07
     }
   },
   {
     "Healthcare": {
       "584.SI": {
-        "market_cap": 5194614,
-        "close_30d": 0.003,
+        "market_cap": 7527062,
+        "close_30d": 0.004,
         "close_today": 0.003,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "QZG.SI": {
-        "market_cap": 28252137,
-        "close_30d": 0.088,
-        "close_today": 0.053,
-        "return_30d": -39.77,
+        "market_cap": 24720620,
+        "close_30d": 0.077,
+        "close_today": 0.058,
+        "return_30d": -24.68,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "MIJ.SI": {
-        "market_cap": 35629987,
-        "close_30d": 0.173,
+        "market_cap": 37071663,
+        "close_30d": 0.18,
         "close_today": 0.18,
-        "return_30d": 4.05,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1D4.SI": {
-        "market_cap": 180810878,
-        "close_30d": 0.163,
-        "close_today": 0.142,
-        "return_30d": -12.88,
+        "market_cap": 172697570,
+        "close_30d": 0.149,
+        "close_today": 0.146,
+        "return_30d": -2.01,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -865,26 +865,26 @@
         "exclusion_reason": null
       },
       "505.SI": {
-        "market_cap": 19762878,
-        "close_30d": 0.017,
-        "close_today": 0.016,
-        "return_30d": -5.88,
+        "market_cap": 20925400,
+        "close_30d": 0.018,
+        "close_today": 0.017,
+        "return_30d": -5.56,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "9QX.SI": {
-        "market_cap": 4768090,
-        "close_30d": 0.004,
-        "close_today": 0.004,
+        "market_cap": 3576068,
+        "close_30d": 0.003,
+        "close_today": 0.003,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "8A8.SI": {
-        "market_cap": 3940963097,
-        "close_30d": 1.63,
+        "market_cap": 4022272001,
+        "close_30d": 1.6,
         "close_today": 1.71,
-        "return_30d": 4.91,
+        "return_30d": 6.87,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -897,31 +897,31 @@
         "exclusion_reason": null
       },
       "P8A.SI": {
-        "market_cap": 31013237,
-        "close_30d": 0.121,
-        "close_today": 0.106,
-        "return_30d": -12.4,
+        "market_cap": 23324004,
+        "close_30d": 0.091,
+        "close_today": 0.111,
+        "return_30d": 21.98,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "8YY.SI": {
-        "market_cap": 45069487,
-        "close_30d": 0.026,
-        "close_today": 0.023,
-        "return_30d": -11.54,
+        "market_cap": 43336045,
+        "close_30d": 0.025,
+        "close_today": 0.015,
+        "return_30d": -40.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "FHH.SI": {
-        "market_cap": 677611185,
-        "close_30d": 0.51,
-        "close_today": 0.52,
-        "return_30d": 1.96,
+        "market_cap": 724113914,
+        "close_30d": 0.545,
+        "close_today": 0.565,
+        "return_30d": 3.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1B1.SI": {
-        "market_cap": 55215182,
+        "market_cap": 52147672,
         "close_30d": 0.34,
         "close_today": 0.31,
         "return_30d": -8.82,
@@ -929,26 +929,26 @@
         "exclusion_reason": null
       },
       "H02.SI": {
-        "market_cap": 2860076795,
-        "close_30d": 12.92,
-        "close_today": 12.49,
-        "return_30d": -3.33,
+        "market_cap": 2831298932,
+        "close_30d": 12.79,
+        "close_today": 12.68,
+        "return_30d": -0.86,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1J5.SI": {
-        "market_cap": 108118059,
-        "close_30d": 0.35,
-        "close_today": 0.355,
-        "return_30d": 1.43,
+        "market_cap": 111207147,
+        "close_30d": 0.36,
+        "close_today": 0.35,
+        "return_30d": -2.78,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Q0F.SI": {
-        "market_cap": 21704532093,
-        "close_30d": 2.48,
-        "close_today": 2.44,
-        "return_30d": -1.61,
+        "market_cap": 21589070613,
+        "close_30d": 2.45,
+        "close_today": 2.33,
+        "return_30d": -4.9,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -961,15 +961,15 @@
         "exclusion_reason": null
       },
       "PRH.SI": {
-        "market_cap": 15362767,
-        "close_30d": 0.024,
+        "market_cap": 14082536,
+        "close_30d": 0.022,
         "close_today": 0.019,
-        "return_30d": -20.83,
+        "return_30d": -13.64,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "O6Z.SI": {
-        "market_cap": 68720377099,
+        "market_cap": 72205299270,
         "close_30d": 79.97,
         "close_today": 79.97,
         "return_30d": 0.0,
@@ -977,32 +977,32 @@
         "exclusion_reason": null
       },
       "Z4D.SI": {
-        "market_cap": 35049827,
-        "close_30d": 0.047,
-        "close_today": 0.039,
-        "return_30d": -17.02,
+        "market_cap": 33558345,
+        "close_30d": 0.045,
+        "close_today": 0.04,
+        "return_30d": -11.11,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "OTX.SI": {
         "market_cap": 26908768,
         "close_30d": 0.2,
-        "close_today": 0.22,
-        "return_30d": 10.0,
+        "close_today": 0.225,
+        "return_30d": 12.5,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "546.SI": {
-        "market_cap": 57760591,
-        "close_30d": 0.106,
-        "close_today": 0.085,
-        "return_30d": -19.81,
+        "market_cap": 52856390,
+        "close_30d": 0.097,
+        "close_today": 0.088,
+        "return_30d": -9.28,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5DX.SI": {
-        "market_cap": 3961170,
-        "close_30d": 0.003,
+        "market_cap": 5281560,
+        "close_30d": 0.004,
         "close_today": 0.004,
         "return_30d": null,
         "excluded_from_aggregate": false,
@@ -1027,16 +1027,16 @@
       "BFK.SI": {
         "market_cap": 3170000,
         "close_30d": 0.1,
-        "close_today": 0.076,
-        "return_30d": -24.0,
+        "close_today": 0.142,
+        "return_30d": 42.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "QC7.SI": {
-        "market_cap": 465118417,
-        "close_30d": 0.49,
-        "close_today": 0.425,
-        "return_30d": -13.27,
+        "market_cap": 460372311,
+        "close_30d": 0.485,
+        "close_today": 0.41,
+        "return_30d": -15.46,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1049,26 +1049,26 @@
         "exclusion_reason": null
       },
       "BSL.SI": {
-        "market_cap": 1505054342,
-        "close_30d": 0.82,
-        "close_today": 0.84,
-        "return_30d": 2.44,
+        "market_cap": 1532585824,
+        "close_30d": 0.835,
+        "close_today": 0.82,
+        "return_30d": -1.8,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AP4.SI": {
-        "market_cap": 1104215234,
-        "close_30d": 0.745,
-        "close_today": 0.78,
-        "return_30d": 4.7,
+        "market_cap": 1089393553,
+        "close_30d": 0.735,
+        "close_today": 0.765,
+        "return_30d": 4.08,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "9G2.SI": {
-        "market_cap": 36205942,
-        "close_30d": 0.022,
-        "close_today": 0.025,
-        "return_30d": 13.64,
+        "market_cap": 39654127,
+        "close_30d": 0.023,
+        "close_today": 0.024,
+        "return_30d": 4.35,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1081,70 +1081,70 @@
         "exclusion_reason": null
       },
       "A50.SI": {
-        "market_cap": 1216406345,
-        "close_30d": 0.046,
+        "market_cap": 1269293577,
+        "close_30d": 0.048,
         "close_today": 0.045,
-        "return_30d": -2.17,
+        "return_30d": -6.25,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "T14.SI": {
-        "market_cap": 5136692078,
-        "close_30d": 3.3527,
-        "close_today": 3.262435,
-        "return_30d": -2.69,
+        "market_cap": 5337737270,
+        "close_30d": 3.40322,
+        "close_today": 3.276856,
+        "return_30d": -3.71,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BVA.SI": {
-        "market_cap": 2424219655,
-        "close_30d": 0.305,
-        "close_today": 0.27,
-        "return_30d": -11.48,
+        "market_cap": 2518062501,
+        "close_30d": 0.315,
+        "close_today": 0.275,
+        "return_30d": -12.7,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "8K7.SI": {
-        "market_cap": 47410761,
-        "close_30d": 0.076,
-        "close_today": 0.07,
-        "return_30d": -7.89,
+        "market_cap": 45539284,
+        "close_30d": 0.073,
+        "close_today": 0.069,
+        "return_30d": -5.48,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "UGS.SI": {
         "market_cap": null,
-        "close_30d": 0.73,
-        "close_today": 0.485,
-        "return_30d": -33.56,
+        "close_30d": 0.535,
+        "close_today": 0.47,
+        "return_30d": -12.15,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ULG.SI": {
-        "market_cap": 797244189,
-        "close_30d": 0.728568,
-        "close_today": 0.49001,
-        "return_30d": -32.74,
+        "market_cap": 585312010,
+        "close_30d": 0.53701,
+        "close_today": 0.466272,
+        "return_30d": -13.17,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "569.SI": {
-        "market_cap": 33219985,
-        "close_30d": 0.065,
-        "close_today": 0.061,
-        "return_30d": -6.15,
+        "market_cap": 32197832,
+        "close_30d": 0.063,
+        "close_today": 0.06,
+        "return_30d": -4.76,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "42C.SI": {
-        "market_cap": 509639187,
-        "close_30d": 0.465,
-        "close_today": 0.43,
-        "return_30d": -7.53,
+        "market_cap": 531559152,
+        "close_30d": 0.485,
+        "close_today": 0.445,
+        "return_30d": -8.25,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -5.88
+      "sector_median": -3.71
     }
   },
   {
@@ -1152,30 +1152,30 @@
       "1U8.SI": {
         "market_cap": 4541235,
         "close_30d": 0.083,
-        "close_today": 0.055,
-        "return_30d": -33.73,
+        "close_today": 0.056,
+        "return_30d": -32.53,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "9SY.SI": {
-        "market_cap": 19629052,
-        "close_30d": 0.105,
-        "close_today": 0.12,
-        "return_30d": 14.29,
+        "market_cap": 24302636,
+        "close_30d": 0.13,
+        "close_today": 0.11,
+        "return_30d": -15.38,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "CLN.SI": {
         "market_cap": 196121939,
         "close_30d": 0.455,
-        "close_today": 0.45,
-        "return_30d": -1.1,
+        "close_today": 0.465,
+        "return_30d": 2.2,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "40V.SI": {
-        "market_cap": 45405273,
-        "close_30d": 0.013,
+        "market_cap": 34927133,
+        "close_30d": 0.01,
         "close_today": 0.008,
         "return_30d": null,
         "excluded_from_aggregate": false,
@@ -1190,89 +1190,89 @@
         "exclusion_reason": null
       },
       "AOF.SI": {
-        "market_cap": 15268013,
-        "close_30d": 0.017,
+        "market_cap": 12573658,
+        "close_30d": 0.014,
         "close_today": 0.012,
-        "return_30d": -29.41,
-        "excluded_from_aggregate": false,
-        "exclusion_reason": null
-      },
-      "1F3.SI": {
-        "market_cap": 22748661,
-        "close_30d": 0.021,
-        "close_today": 0.018,
         "return_30d": -14.29,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
+      "1F3.SI": {
+        "market_cap": 21665391,
+        "close_30d": 0.02,
+        "close_today": 0.016,
+        "return_30d": -20.0,
+        "excluded_from_aggregate": false,
+        "exclusion_reason": null
+      },
       "TAP.SI": {
-        "market_cap": 76925954,
-        "close_30d": 0.2,
-        "close_today": 0.189,
-        "return_30d": -5.5,
+        "market_cap": 76541324,
+        "close_30d": 0.199,
+        "close_today": 0.188,
+        "return_30d": -5.53,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "B61.SI": {
-        "market_cap": 1139209834,
-        "close_30d": 4.4,
-        "close_today": 4.2,
-        "return_30d": -4.55,
+        "market_cap": 1136620721,
+        "close_30d": 4.39,
+        "close_today": 4.14,
+        "return_30d": -5.69,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BTE.SI": {
-        "market_cap": 269362935,
-        "close_30d": 0.355,
+        "market_cap": 239012182,
+        "close_30d": 0.315,
         "close_today": 0.32,
-        "return_30d": -9.86,
+        "return_30d": 1.59,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "9CI.SI": {
-        "market_cap": 11784733978,
-        "close_30d": 2.36,
-        "close_today": 2.31,
-        "return_30d": -2.12,
+        "market_cap": 11884604605,
+        "close_30d": 2.38,
+        "close_today": 2.21,
+        "return_30d": -7.14,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1D5.SI": {
         "market_cap": 16099980,
         "close_30d": 0.001,
-        "close_today": 0.001,
+        "close_today": 0.002,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "C33.SI": {
-        "market_cap": 221981617,
-        "close_30d": 0.26,
-        "close_today": 0.26,
-        "return_30d": 0.0,
+        "market_cap": 230519371,
+        "close_30d": 0.27,
+        "close_today": 0.28,
+        "return_30d": 3.7,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "C09.SI": {
-        "market_cap": 6387822369,
-        "close_30d": 7.15,
-        "close_today": 6.25,
-        "return_30d": -12.59,
+        "market_cap": 6548634680,
+        "close_30d": 7.33,
+        "close_today": 6.31,
+        "return_30d": -13.92,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "W8W.SI": {
-        "market_cap": 175492000,
-        "close_30d": 0.365,
+        "market_cap": 165876000,
+        "close_30d": 0.345,
         "close_today": 0.325,
-        "return_30d": -10.96,
+        "return_30d": -5.8,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1C0.SI": {
         "market_cap": 19397069,
-        "close_30d": 0.01,
-        "close_today": 0.008,
+        "close_30d": 0.009,
+        "close_today": 0.009,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
@@ -1280,80 +1280,80 @@
       "O10.SI": {
         "market_cap": 472301580,
         "close_30d": 0.96,
-        "close_today": 0.94,
-        "return_30d": -2.08,
+        "close_today": 0.96,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5F4.SI": {
         "market_cap": 8265922,
         "close_30d": 0.023,
-        "close_today": 0.018,
-        "return_30d": -21.74,
+        "close_today": 0.024,
+        "return_30d": 4.35,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ADN.SI": {
-        "market_cap": 1089742552,
+        "market_cap": 1322462312,
         "close_30d": 0.965,
-        "close_today": 0.94,
-        "return_30d": -2.59,
+        "close_today": 0.95,
+        "return_30d": -1.55,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "TQ5.SI": {
-        "market_cap": 3513807207,
-        "close_30d": 0.895,
-        "close_today": 0.98,
-        "return_30d": 9.5,
+        "market_cap": 3533437415,
+        "close_30d": 0.9,
+        "close_today": 0.955,
+        "return_30d": 6.11,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S3N.SI": {
-        "market_cap": 277640085,
-        "close_30d": 0.082,
-        "close_today": 0.072,
-        "return_30d": -12.2,
+        "market_cap": 281025940,
+        "close_30d": 0.083,
+        "close_today": 0.076,
+        "return_30d": -8.43,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5PC.SI": {
-        "market_cap": 38061326,
-        "close_30d": 0.106,
+        "market_cap": 36625050,
+        "close_30d": 0.102,
         "close_today": 0.104,
-        "return_30d": -1.89,
+        "return_30d": 1.96,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "F17.SI": {
-        "market_cap": 2396932565,
-        "close_30d": 2.15,
-        "close_today": 1.86,
-        "return_30d": -13.49,
+        "market_cap": 2263150282,
+        "close_30d": 2.03,
+        "close_today": 1.82,
+        "return_30d": -10.34,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "40B.SI": {
-        "market_cap": 21217500,
-        "close_30d": 0.1,
+        "market_cap": 19095750,
+        "close_30d": 0.09,
         "close_today": 0.09,
-        "return_30d": -10.0,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "H13.SI": {
         "market_cap": 1248195544,
         "close_30d": 1.88,
-        "close_today": 1.76,
-        "return_30d": -6.38,
+        "close_today": 1.7,
+        "return_30d": -9.57,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "H30.SI": {
-        "market_cap": 734934347,
-        "close_30d": 0.935,
-        "close_today": 0.945,
-        "return_30d": 1.07,
+        "market_cap": 731004217,
+        "close_30d": 0.93,
+        "close_today": 0.92,
+        "return_30d": -1.08,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1366,42 +1366,42 @@
         "exclusion_reason": null
       },
       "H78.SI": {
-        "market_cap": 22684766766,
-        "close_30d": 10.72864,
-        "close_today": 10.88338,
-        "return_30d": 1.44,
+        "market_cap": 23079723504,
+        "close_30d": 10.96018,
+        "close_today": 11.501376,
+        "return_30d": 4.94,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AZA.SI": {
         "market_cap": 9382107,
-        "close_30d": 0.11,
-        "close_today": 0.11,
-        "return_30d": 0.0,
+        "close_30d": 0.118,
+        "close_today": 0.09,
+        "return_30d": -23.73,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "JCO.SI": {
         "market_cap": 185909588,
         "close_30d": 0.38,
-        "close_today": 0.32,
-        "return_30d": -15.79,
+        "close_today": 0.34,
+        "return_30d": -10.53,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5I1.SI": {
         "market_cap": 46534412,
         "close_30d": 0.042,
-        "close_today": 0.04,
-        "return_30d": -4.76,
+        "close_today": 0.039,
+        "return_30d": -7.14,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "41O.SI": {
-        "market_cap": 224337847,
-        "close_30d": 0.515,
-        "close_today": 0.48,
-        "return_30d": -6.8,
+        "market_cap": 211269622,
+        "close_30d": 0.485,
+        "close_today": 0.475,
+        "return_30d": -2.06,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1414,10 +1414,10 @@
         "exclusion_reason": null
       },
       "LJ3.SI": {
-        "market_cap": 672224586,
-        "close_30d": 0.895,
-        "close_today": 0.91,
-        "return_30d": 1.68,
+        "market_cap": 664713697,
+        "close_30d": 0.885,
+        "close_today": 0.835,
+        "return_30d": -5.65,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1430,71 +1430,71 @@
         "exclusion_reason": null
       },
       "5UX.SI": {
-        "market_cap": 298234727,
-        "close_30d": 0.071,
+        "market_cap": 302435216,
+        "close_30d": 0.072,
         "close_today": 0.071,
-        "return_30d": 0.0,
+        "return_30d": -1.39,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "P36.SI": {
-        "market_cap": 17930885,
-        "close_30d": 0.035,
-        "close_today": 0.026,
-        "return_30d": -25.71,
+        "market_cap": 15881641,
+        "close_30d": 0.031,
+        "close_today": 0.03,
+        "return_30d": -3.23,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5AE.SI": {
-        "market_cap": 63467771,
-        "close_30d": 0.023,
-        "close_today": 0.021,
-        "return_30d": -8.7,
+        "market_cap": 66227239,
+        "close_30d": 0.024,
+        "close_today": 0.024,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "OYY.SI": {
-        "market_cap": 1228400000,
-        "close_30d": 1.66,
-        "close_today": 1.6,
-        "return_30d": -3.61,
+        "market_cap": 1213600000,
+        "close_30d": 1.64,
+        "close_today": 1.54,
+        "return_30d": -6.1,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5IC.SI": {
         "market_cap": 185459993,
         "close_30d": 0.37,
-        "close_today": 0.37,
-        "return_30d": 0.0,
+        "close_today": 0.365,
+        "return_30d": -1.35,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "U06.SI": {
-        "market_cap": 3955166559,
-        "close_30d": 2.76,
-        "close_today": 2.57,
-        "return_30d": -6.88,
+        "market_cap": 3883514991,
+        "close_30d": 2.71,
+        "close_today": 2.51,
+        "return_30d": -7.38,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "SHE.SI": {
-        "market_cap": 160011530,
-        "close_30d": 0.515,
-        "close_today": 0.46,
-        "return_30d": -10.68,
+        "market_cap": 155351000,
+        "close_30d": 0.5,
+        "close_today": 0.465,
+        "return_30d": -7.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "581.SI": {
-        "market_cap": 6920220,
-        "close_30d": 0.021,
-        "close_today": 0.025,
-        "return_30d": 19.05,
+        "market_cap": 8238358,
+        "close_30d": 0.025,
+        "close_today": 0.026,
+        "return_30d": 4.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S2D.SI": {
-        "market_cap": 1402462347,
+        "market_cap": 1474892110,
         "close_30d": 9.5,
         "close_today": 9.5,
         "return_30d": 0.0,
@@ -1502,71 +1502,71 @@
         "exclusion_reason": null
       },
       "T24.SI": {
-        "market_cap": 355488412,
-        "close_30d": 0.28,
-        "close_today": 0.275,
-        "return_30d": -1.79,
+        "market_cap": 336444390,
+        "close_30d": 0.265,
+        "close_today": 0.265,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "U14.SI": {
-        "market_cap": 6592857580,
-        "close_30d": 7.78,
-        "close_today": 7.44,
-        "return_30d": -4.37,
+        "market_cap": 6626754020,
+        "close_30d": 7.82,
+        "close_today": 7.32,
+        "return_30d": -6.39,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "EH5.SI": {
-        "market_cap": 969185552,
-        "close_30d": 0.485,
+        "market_cap": 957354845,
+        "close_30d": 0.49,
         "close_today": 0.43,
-        "return_30d": -11.34,
+        "return_30d": -12.24,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "W05.SI": {
-        "market_cap": 1101294446,
-        "close_30d": 1.44,
-        "close_today": 1.38,
-        "return_30d": -4.17,
+        "market_cap": 1085998690,
+        "close_30d": 1.42,
+        "close_today": 1.35,
+        "return_30d": -4.93,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BJV.SI": {
-        "market_cap": 15533598,
-        "close_30d": 0.088,
+        "market_cap": 15357080,
+        "close_30d": 0.087,
         "close_today": 0.082,
-        "return_30d": -6.82,
+        "return_30d": -5.75,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Z25.SI": {
         "market_cap": 898163949,
         "close_30d": 0.465,
-        "close_today": 0.415,
-        "return_30d": -10.75,
+        "close_today": 0.385,
+        "return_30d": -17.2,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5DM.SI": {
-        "market_cap": 38355600,
-        "close_30d": 0.015,
+        "market_cap": 33241520,
+        "close_30d": 0.013,
         "close_today": 0.012,
-        "return_30d": -20.0,
+        "return_30d": -7.69,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -5.0
+      "sector_median": -5.59
     }
   },
   {
     "Energy": {
       "5AU.SI": {
-        "market_cap": 21224301,
-        "close_30d": 0.129,
-        "close_today": 0.108,
-        "return_30d": -16.28,
+        "market_cap": 21388831,
+        "close_30d": 0.13,
+        "close_today": 0.102,
+        "return_30d": -21.54,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1581,40 +1581,40 @@
       "Y35.SI": {
         "market_cap": 71964159,
         "close_30d": 0.017,
-        "close_today": 0.014,
-        "return_30d": -17.65,
+        "close_today": 0.015,
+        "return_30d": -11.76,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "585.SI": {
         "market_cap": 8042875,
         "close_30d": 0.003,
-        "close_today": 0.002,
+        "close_today": 0.003,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BTP.SI": {
-        "market_cap": 77983298,
-        "close_30d": 0.385,
-        "close_today": 0.35,
-        "return_30d": -9.09,
+        "market_cap": 74944988,
+        "close_30d": 0.37,
+        "close_today": 0.32,
+        "return_30d": -13.51,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BEZ.SI": {
-        "market_cap": 99129607,
-        "close_30d": 0.33,
-        "close_today": 0.325,
-        "return_30d": -1.52,
+        "market_cap": 114149244,
+        "close_30d": 0.38,
+        "close_today": 0.32,
+        "return_30d": -15.79,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "C13.SI": {
-        "market_cap": 23261452,
-        "close_30d": 0.011,
+        "market_cap": 21146775,
+        "close_30d": 0.01,
         "close_today": 0.01,
-        "return_30d": -9.09,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1627,26 +1627,26 @@
         "exclusion_reason": null
       },
       "G92.SI": {
-        "market_cap": 1092433207,
-        "close_30d": 1.27,
-        "close_today": 1.13,
-        "return_30d": -11.02,
+        "market_cap": 1066627698,
+        "close_30d": 1.24,
+        "close_today": 1.14,
+        "return_30d": -8.06,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BDU.SI": {
-        "market_cap": 44310257,
-        "close_30d": 0.315,
-        "close_today": 0.36,
-        "return_30d": 14.29,
+        "market_cap": 40793570,
+        "close_30d": 0.29,
+        "close_today": 0.34,
+        "return_30d": 17.24,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "RE4.SI": {
-        "market_cap": 903158860,
-        "close_30d": 0.51,
-        "close_today": 0.455,
-        "return_30d": -10.78,
+        "market_cap": 929722356,
+        "close_30d": 0.525,
+        "close_today": 0.47,
+        "return_30d": -10.48,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1659,82 +1659,82 @@
         "exclusion_reason": null
       },
       "JFQ.SI": {
-        "market_cap": 3084693,
-        "close_30d": 0.012,
+        "market_cap": 3341751,
+        "close_30d": 0.013,
         "close_today": 0.012,
-        "return_30d": 0.0,
+        "return_30d": -7.69,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5G2.SI": {
-        "market_cap": 49345268,
-        "close_30d": 0.07,
-        "close_today": 0.043,
-        "return_30d": -38.57,
+        "market_cap": 51460065,
+        "close_30d": 0.073,
+        "close_today": 0.058,
+        "return_30d": -20.55,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "M05.SI": {
-        "market_cap": 44421836,
+        "market_cap": 44421800,
         "close_30d": 0.2,
-        "close_today": 0.189,
-        "return_30d": -5.5,
+        "close_today": 0.194,
+        "return_30d": -3.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5NF.SI": {
-        "market_cap": 38252898,
-        "close_30d": 0.081,
-        "close_today": 0.065,
-        "return_30d": -19.75,
+        "market_cap": 35891608,
+        "close_30d": 0.076,
+        "close_today": 0.067,
+        "return_30d": -11.84,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "DU4.SI": {
-        "market_cap": 143696482,
-        "close_30d": 0.076,
-        "close_today": 0.06,
-        "return_30d": -21.05,
+        "market_cap": 136133509,
+        "close_30d": 0.072,
+        "close_today": 0.061,
+        "return_30d": -15.28,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "TPED.SI": {
         "market_cap": null,
-        "close_30d": 6.19,
-        "close_today": 5.54,
-        "return_30d": -10.5,
+        "close_30d": 5.67,
+        "close_today": 5.43,
+        "return_30d": -4.23,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "T13.SI": {
-        "market_cap": 127390804,
-        "close_30d": 0.152,
-        "close_today": 0.13,
-        "return_30d": -14.47,
+        "market_cap": 125714610,
+        "close_30d": 0.15,
+        "close_today": 0.123,
+        "return_30d": -18.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5WH.SI": {
-        "market_cap": 69229486,
-        "close_30d": 0.051,
-        "close_today": 0.044,
-        "return_30d": -13.73,
+        "market_cap": 70586927,
+        "close_30d": 0.052,
+        "close_today": 0.042,
+        "return_30d": -19.23,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5E2.SI": {
-        "market_cap": 6201393264,
-        "close_30d": 1.83,
-        "close_today": 1.29,
-        "return_30d": -29.51,
+        "market_cap": 6564551608,
+        "close_30d": 1.94,
+        "close_today": 1.25,
+        "return_30d": -35.57,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "C9Q.SI": {
-        "market_cap": 91200000,
-        "close_30d": 0.095,
-        "close_today": 0.101,
-        "return_30d": 6.32,
+        "market_cap": 93120000,
+        "close_30d": 0.097,
+        "close_today": 0.096,
+        "return_30d": -1.03,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1746,24 +1746,24 @@
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -10.5
+      "sector_median": -10.48
     }
   },
   {
     "Utilities": {
       "5CR.SI": {
-        "market_cap": 6466844,
-        "close_30d": 0.002,
-        "close_today": 0.003,
+        "market_cap": 9700267,
+        "close_30d": 0.003,
+        "close_today": 0.001,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "YSV.SI": {
-        "market_cap": 21855143,
-        "close_30d": 0.08,
-        "close_today": 0.06,
-        "return_30d": -25.0,
+        "market_cap": 19669628,
+        "close_30d": 0.072,
+        "close_today": 0.067,
+        "return_30d": -6.94,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1776,26 +1776,26 @@
         "exclusion_reason": null
       },
       "BEH.SI": {
-        "market_cap": 2665457,
-        "close_30d": 0.034,
+        "market_cap": 1803103,
+        "close_30d": 0.023,
         "close_today": 0.021,
-        "return_30d": -38.24,
+        "return_30d": -8.7,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "SEG.SI": {
-        "market_cap": 394913164,
-        "close_30d": 0.052,
-        "close_today": 0.045,
-        "return_30d": -13.46,
+        "market_cap": 413395803,
+        "close_30d": 0.051,
+        "close_today": 0.049,
+        "return_30d": -3.92,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5IG.SI": {
-        "market_cap": 256768298,
-        "close_30d": 0.047,
-        "close_today": 0.051,
-        "return_30d": 8.51,
+        "market_cap": 295010385,
+        "close_30d": 0.054,
+        "close_today": 0.045,
+        "return_30d": -16.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1808,18 +1808,18 @@
         "exclusion_reason": null
       },
       "L02.SI": {
-        "market_cap": 84933109,
-        "close_30d": 0.028,
-        "close_today": 0.032,
-        "return_30d": 14.29,
+        "market_cap": 66733157,
+        "close_30d": 0.022,
+        "close_today": 0.031,
+        "return_30d": 40.91,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AJ2.SI": {
-        "market_cap": 10815581,
-        "close_30d": 0.029,
+        "market_cap": 12307386,
+        "close_30d": 0.033,
         "close_today": 0.03,
-        "return_30d": 3.45,
+        "return_30d": -9.09,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1832,55 +1832,55 @@
         "exclusion_reason": null
       },
       "BHK.SI": {
-        "market_cap": 401803853,
-        "close_30d": 0.156,
-        "close_today": 0.173,
-        "return_30d": 10.9,
+        "market_cap": 412106516,
+        "close_30d": 0.16,
+        "close_today": 0.23,
+        "return_30d": 43.75,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5GD.SI": {
-        "market_cap": 468285607,
-        "close_30d": 0.57,
-        "close_today": 0.585,
-        "return_30d": 2.63,
+        "market_cap": 464177839,
+        "close_30d": 0.565,
+        "close_today": 0.595,
+        "return_30d": 5.31,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BWM.SI": {
-        "market_cap": 1003884350,
-        "close_30d": 0.7,
+        "market_cap": 996713747,
+        "close_30d": 0.695,
         "close_today": 0.69,
-        "return_30d": -1.43,
+        "return_30d": -0.72,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": 1.31
+      "sector_median": -2.32
     }
   },
   {
     "Consumer Defensive": {
       "BAC.SI": {
-        "market_cap": 17220000,
-        "close_30d": 0.123,
-        "close_today": 0.127,
-        "return_30d": 3.25,
+        "market_cap": 17780000,
+        "close_30d": 0.127,
+        "close_today": 0.136,
+        "return_30d": 7.09,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "P74.SI": {
-        "market_cap": 14421421,
+        "market_cap": 13661172,
         "close_30d": 0.02,
-        "close_today": 0.02,
-        "return_30d": 0.0,
+        "close_today": 0.024,
+        "return_30d": 20.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BHD.SI": {
-        "market_cap": 4895862,
-        "close_30d": 0.012,
+        "market_cap": 6935804,
+        "close_30d": 0.017,
         "close_today": 0.011,
-        "return_30d": -8.33,
+        "return_30d": -35.29,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1895,16 +1895,16 @@
       "D03.SI": {
         "market_cap": 101085921,
         "close_30d": 0.052,
-        "close_today": 0.046,
-        "return_30d": -11.54,
+        "close_today": 0.045,
+        "return_30d": -13.46,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "P34.SI": {
-        "market_cap": 415586760,
-        "close_30d": 0.68,
-        "close_today": 0.64,
-        "return_30d": -5.88,
+        "market_cap": 418642545,
+        "close_30d": 0.685,
+        "close_today": 0.63,
+        "return_30d": -8.03,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1925,34 +1925,34 @@
         "exclusion_reason": null
       },
       "BQD.SI": {
-        "market_cap": 109610887,
-        "close_30d": 0.36,
-        "close_today": 0.355,
-        "return_30d": -1.39,
+        "market_cap": 91342406,
+        "close_30d": 0.3,
+        "close_today": 0.38,
+        "return_30d": 26.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "F03.SI": {
-        "market_cap": 1338962727,
-        "close_30d": 2.04,
-        "close_today": 1.63,
-        "return_30d": -20.1,
+        "market_cap": 1319272098,
+        "close_30d": 2.01,
+        "close_today": 1.7,
+        "return_30d": -15.42,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "F99.SI": {
-        "market_cap": 1948451241,
-        "close_30d": 1.34,
-        "close_today": 1.33,
-        "return_30d": -0.75,
+        "market_cap": 1962991922,
+        "close_30d": 1.35,
+        "close_today": 1.31,
+        "return_30d": -2.96,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5EV.SI": {
-        "market_cap": 20468753,
-        "close_30d": 0.063,
-        "close_today": 0.06,
-        "return_30d": -4.76,
+        "market_cap": 19169149,
+        "close_30d": 0.059,
+        "close_today": 0.059,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -1967,32 +1967,32 @@
       "BEW.SI": {
         "market_cap": 249490257,
         "close_30d": 0.72,
-        "close_today": 0.78,
-        "return_30d": 8.33,
+        "close_today": 0.75,
+        "return_30d": 4.17,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BNE.SI": {
-        "market_cap": 143505588,
-        "close_30d": 0.5,
-        "close_today": 0.545,
-        "return_30d": 9.0,
+        "market_cap": 127719973,
+        "close_30d": 0.445,
+        "close_today": 0.515,
+        "return_30d": 15.73,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "K03.SI": {
-        "market_cap": 22198767,
-        "close_30d": 0.86,
+        "market_cap": 21811579,
+        "close_30d": 0.845,
         "close_today": 0.835,
-        "return_30d": -2.91,
+        "return_30d": -1.18,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "LGH.SI": {
-        "market_cap": 21762300,
-        "close_30d": 0.215,
-        "close_today": 0.215,
-        "return_30d": 0.0,
+        "market_cap": 22774500,
+        "close_30d": 0.225,
+        "close_today": 0.21,
+        "return_30d": -6.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2005,24 +2005,24 @@
         "exclusion_reason": null
       },
       "CNE.SI": {
-        "market_cap": 23558483,
-        "close_30d": 0.097,
+        "market_cap": 25744322,
+        "close_30d": 0.106,
         "close_today": 0.094,
-        "return_30d": -3.09,
+        "return_30d": -11.32,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "OTS.SI": {
-        "market_cap": 35952000,
-        "close_30d": 0.168,
-        "close_today": 0.165,
-        "return_30d": -1.79,
+        "market_cap": 36166000,
+        "close_30d": 0.169,
+        "close_today": 0.168,
+        "return_30d": -0.59,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "579.SI": {
-        "market_cap": 51720948,
-        "close_30d": 0.002,
+        "market_cap": 77581422,
+        "close_30d": 0.003,
         "close_today": 0.002,
         "return_30d": null,
         "excluded_from_aggregate": false,
@@ -2031,32 +2031,32 @@
       "RQ1.SI": {
         "market_cap": 56489442,
         "close_30d": 0.136,
-        "close_today": 0.135,
-        "return_30d": -0.74,
+        "close_today": 0.133,
+        "return_30d": -2.21,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Q01.SI": {
-        "market_cap": 526370622,
-        "close_30d": 0.915,
-        "close_today": 0.91,
-        "return_30d": -0.55,
+        "market_cap": 523494280,
+        "close_30d": 0.91,
+        "close_today": 0.9,
+        "return_30d": -1.1,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "NR7.SI": {
         "market_cap": 154672694,
         "close_30d": 0.085,
-        "close_today": 0.071,
-        "return_30d": -16.47,
+        "close_today": 0.076,
+        "return_30d": -10.59,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AAJ.SI": {
-        "market_cap": 18968724,
-        "close_30d": 0.021,
+        "market_cap": 19871996,
+        "close_30d": 0.022,
         "close_today": 0.022,
-        "return_30d": 4.76,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2069,7 +2069,7 @@
         "exclusion_reason": null
       },
       "TSH.SI": {
-        "market_cap": 453225135,
+        "market_cap": 438670234,
         "close_30d": 0.365,
         "close_today": 0.355,
         "return_30d": -2.74,
@@ -2077,30 +2077,30 @@
         "exclusion_reason": null
       },
       "Y03.SI": {
-        "market_cap": 336811597,
-        "close_30d": 0.535,
-        "close_today": 0.515,
-        "return_30d": -3.74,
+        "market_cap": 339959368,
+        "close_30d": 0.54,
+        "close_today": 0.505,
+        "return_30d": -6.48,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5EG.SI": {
-        "market_cap": 21109184,
-        "close_30d": 0.02,
+        "market_cap": 22164643,
+        "close_30d": 0.021,
         "close_today": 0.022,
-        "return_30d": 10.0,
+        "return_30d": 4.76,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "42W.SI": {
-        "market_cap": 54282597,
-        "close_30d": 0.027,
+        "market_cap": 50261664,
+        "close_30d": 0.025,
         "close_today": 0.025,
-        "return_30d": -7.41,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -1.07
+      "sector_median": -0.84
     }
   },
   {
@@ -2122,72 +2122,72 @@
         "exclusion_reason": null
       },
       "TCU.SI": {
-        "market_cap": 229390000,
-        "close_30d": 1.0,
-        "close_today": 1.08,
-        "return_30d": 8.0,
+        "market_cap": 227096100,
+        "close_30d": 0.99,
+        "close_today": 1.04,
+        "return_30d": 5.05,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "D05.SI": {
-        "market_cap": 210427606021,
-        "close_30d": 73.99,
-        "close_today": 66.15,
-        "return_30d": -10.6,
+        "market_cap": 201298364025,
+        "close_30d": 70.78,
+        "close_today": 66.7,
+        "return_30d": -5.76,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "B73.SI": {
-        "market_cap": 220190126,
+        "market_cap": 219419771,
         "close_30d": 0.128,
-        "close_today": 0.128,
-        "return_30d": 0.0,
+        "close_today": 0.127,
+        "return_30d": -0.78,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "G07.SI": {
-        "market_cap": 18402645402,
-        "close_30d": 19.44,
-        "close_today": 18.5,
-        "return_30d": -4.84,
+        "market_cap": 17579070221,
+        "close_30d": 18.57,
+        "close_today": 18.6,
+        "return_30d": 0.16,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "8A1.SI": {
         "market_cap": 6284799,
         "close_30d": 0.128,
-        "close_today": 0.132,
-        "return_30d": 3.13,
+        "close_today": 0.12,
+        "return_30d": -6.25,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S41.SI": {
         "market_cap": 1075472056,
         "close_30d": 2.39,
-        "close_today": 2.32,
-        "return_30d": -2.93,
+        "close_today": 2.28,
+        "return_30d": -4.6,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BLS.SI": {
-        "market_cap": 140528578,
-        "close_30d": 1.49,
-        "close_today": 1.47,
-        "return_30d": -1.34,
+        "market_cap": 138642288,
+        "close_30d": 1.47,
+        "close_today": 1.45,
+        "return_30d": -1.36,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "I49.SI": {
         "market_cap": 57899328,
         "close_30d": 0.154,
-        "close_today": 0.133,
-        "return_30d": -13.64,
+        "close_today": 0.136,
+        "return_30d": -11.69,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "E9L.SI": {
-        "market_cap": 4427553,
-        "close_30d": 0.002,
+        "market_cap": 6641330,
+        "close_30d": 0.003,
         "close_today": 0.002,
         "return_30d": null,
         "excluded_from_aggregate": false,
@@ -2210,10 +2210,10 @@
         "exclusion_reason": null
       },
       "N33.SI": {
-        "market_cap": 34197090197,
-        "close_30d": 0.016113,
-        "close_today": 0.016113,
-        "return_30d": 0.0,
+        "market_cap": 35427598230,
+        "close_30d": 0.016018,
+        "close_today": 0.016027,
+        "return_30d": 0.06,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2226,58 +2226,58 @@
         "exclusion_reason": null
       },
       "O39.SI": {
-        "market_cap": 130507164333,
-        "close_30d": 29.03,
-        "close_today": 26.8,
-        "return_30d": -7.68,
+        "market_cap": 125202437887,
+        "close_30d": 27.85,
+        "close_today": 27.16,
+        "return_30d": -2.48,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "P15.SI": {
         "market_cap": 1230575163,
         "close_30d": 0.465,
-        "close_today": 0.47,
-        "return_30d": 1.08,
+        "close_today": 0.465,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "K6S.SI": {
-        "market_cap": 37427120522,
-        "close_30d": 17.7951,
-        "close_today": 17.40825,
-        "return_30d": -2.17,
+        "market_cap": 39645464571,
+        "close_30d": 17.8572,
+        "close_today": 17.4852,
+        "return_30d": -2.08,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "XZB.SI": {
-        "market_cap": 46536350,
-        "close_30d": 0.176,
+        "market_cap": 47593994,
+        "close_30d": 0.18,
         "close_today": 0.17,
-        "return_30d": -3.41,
+        "return_30d": -5.56,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S35.SI": {
-        "market_cap": 342836001,
-        "close_30d": 1.45,
-        "close_today": 1.53,
-        "return_30d": 5.52,
+        "market_cap": 349929160,
+        "close_30d": 1.48,
+        "close_today": 1.52,
+        "return_30d": 2.7,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S68.SI": {
-        "market_cap": 22273544467,
-        "close_30d": 20.8,
-        "close_today": 20.09,
-        "return_30d": -3.41,
+        "market_cap": 22070084205,
+        "close_30d": 20.61,
+        "close_today": 20.56,
+        "return_30d": -0.24,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S23.SI": {
-        "market_cap": 119807846,
-        "close_30d": 0.755,
-        "close_today": 0.755,
-        "return_30d": 0.0,
+        "market_cap": 122981564,
+        "close_30d": 0.775,
+        "close_today": 0.78,
+        "return_30d": 0.65,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2290,63 +2290,63 @@
         "exclusion_reason": null
       },
       "42T.SI": {
-        "market_cap": 77023803,
-        "close_30d": 0.049,
-        "close_today": 0.047,
-        "return_30d": -4.08,
+        "market_cap": 75451888,
+        "close_30d": 0.048,
+        "close_today": 0.046,
+        "return_30d": -4.17,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "U10.SI": {
-        "market_cap": 3218295541,
-        "close_30d": 3.27,
-        "close_today": 2.9,
-        "return_30d": -11.31,
+        "market_cap": 3090351070,
+        "close_30d": 3.14,
+        "close_today": 2.86,
+        "return_30d": -8.92,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "U11.SI": {
-        "market_cap": 68481206950,
-        "close_30d": 41.54,
-        "close_today": 35.81,
-        "return_30d": -13.79,
+        "market_cap": 63370669118,
+        "close_30d": 38.44,
+        "close_today": 36.29,
+        "return_30d": -5.59,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "U13.SI": {
-        "market_cap": 504528750,
-        "close_30d": 8.25,
-        "close_today": 8.06,
-        "return_30d": -2.3,
+        "market_cap": 503917200,
+        "close_30d": 8.24,
+        "close_today": 8.2,
+        "return_30d": -0.49,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "YF8.SI": {
-        "market_cap": 684782208,
-        "close_30d": 0.197,
-        "close_today": 0.199,
-        "return_30d": 1.02,
+        "market_cap": 747351141,
+        "close_30d": 0.215,
+        "close_today": 0.195,
+        "return_30d": -9.3,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "8YZ.SI": {
-        "market_cap": 2040282574,
-        "close_30d": 0.585,
-        "close_today": 0.53,
-        "return_30d": -9.4,
+        "market_cap": 2092597512,
+        "close_30d": 0.6,
+        "close_today": 0.525,
+        "return_30d": -12.5,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -1.75
+      "sector_median": -1.21
     }
   },
   {
     "Communication Services": {
       "S7OU.SI": {
-        "market_cap": 130057549,
-        "close_30d": 0.072,
-        "close_today": 0.068,
-        "return_30d": -5.56,
+        "market_cap": 126444839,
+        "close_30d": 0.07,
+        "close_today": 0.069,
+        "return_30d": -1.43,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2361,80 +2361,80 @@
       "AWV.SI": {
         "market_cap": 6551239,
         "close_30d": 0.205,
-        "close_today": 0.187,
-        "return_30d": -8.78,
+        "close_today": 0.19,
+        "return_30d": -7.32,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BAI.SI": {
         "market_cap": 7229257,
         "close_30d": 0.54,
-        "close_today": 0.42,
-        "return_30d": -22.22,
+        "close_today": 0.44,
+        "return_30d": -18.52,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "XJB.SI": {
-        "market_cap": 64078950,
-        "close_30d": 0.06,
+        "market_cap": 53399125,
+        "close_30d": 0.05,
         "close_today": 0.05,
-        "return_30d": -16.67,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "GEH.SI": {
-        "market_cap": 65595690,
-        "close_30d": 0.158,
-        "close_today": 0.155,
-        "return_30d": -1.9,
+        "market_cap": 65180528,
+        "close_30d": 0.157,
+        "close_today": 0.144,
+        "return_30d": -8.28,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "SEJ.SI": {
         "market_cap": 11789999,
         "close_30d": 0.055,
-        "close_today": 0.055,
-        "return_30d": 0.0,
+        "close_today": 0.053,
+        "return_30d": -3.64,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "9VW.SI": {
         "market_cap": 1909845,
         "close_30d": 0.104,
-        "close_today": 0.095,
-        "return_30d": -8.65,
+        "close_today": 0.067,
+        "return_30d": -35.58,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "CC3.SI": {
-        "market_cap": 1864837816,
-        "close_30d": 1.08,
-        "close_today": 1.13,
-        "return_30d": 4.63,
+        "market_cap": 1847570799,
+        "close_30d": 1.07,
+        "close_today": 1.17,
+        "return_30d": 9.35,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "T41.SI": {
-        "market_cap": 99972334,
-        "close_30d": 0.22,
+        "market_cap": 97700235,
+        "close_30d": 0.215,
         "close_today": 0.2,
-        "return_30d": -9.09,
+        "return_30d": -6.98,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "E27.SI": {
         "market_cap": 17641963,
         "close_30d": 0.003,
-        "close_today": 0.003,
+        "close_today": 0.002,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1D1.SI": {
-        "market_cap": 17344635,
-        "close_30d": 0.017,
-        "close_today": 0.014,
-        "return_30d": -17.65,
+        "market_cap": 23466271,
+        "close_30d": 0.023,
+        "close_today": 0.016,
+        "return_30d": -30.43,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2447,10 +2447,10 @@
         "exclusion_reason": null
       },
       "WKS.SI": {
-        "market_cap": 94537696,
-        "close_30d": 0.215,
-        "close_today": 0.21,
-        "return_30d": -2.33,
+        "market_cap": 96736247,
+        "close_30d": 0.22,
+        "close_today": 0.205,
+        "return_30d": -6.82,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2462,7 +2462,7 @@
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -7.11
+      "sector_median": -6.9
     }
   },
   {
@@ -2476,10 +2476,10 @@
         "exclusion_reason": null
       },
       "BTX.SI": {
-        "market_cap": 13673515,
-        "close_30d": 0.295,
-        "close_today": 0.255,
-        "return_30d": -13.56,
+        "market_cap": 12978252,
+        "close_30d": 0.28,
+        "close_today": 0.275,
+        "return_30d": -1.79,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2492,66 +2492,66 @@
         "exclusion_reason": null
       },
       "AWG.SI": {
-        "market_cap": 23111613,
-        "close_30d": 0.215,
+        "market_cap": 18596786,
+        "close_30d": 0.173,
         "close_today": 0.189,
-        "return_30d": -12.09,
+        "return_30d": 9.25,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "A55.SI": {
-        "market_cap": 48038755,
-        "close_30d": 0.13,
-        "close_today": 0.11,
-        "return_30d": -15.38,
+        "market_cap": 43973937,
+        "close_30d": 0.119,
+        "close_today": 0.113,
+        "return_30d": -5.04,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5WV.SI": {
-        "market_cap": 13316644,
-        "close_30d": 0.009,
-        "close_today": 0.008,
+        "market_cap": 14796272,
+        "close_30d": 0.01,
+        "close_today": 0.009,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BEC.SI": {
-        "market_cap": 1127578865,
-        "close_30d": 4.11,
-        "close_today": 4.13,
-        "return_30d": 0.49,
+        "market_cap": 1138552869,
+        "close_30d": 4.15,
+        "close_today": 4.06,
+        "return_30d": -2.17,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5TP.SI": {
-        "market_cap": 457976683,
-        "close_30d": 1.13,
-        "close_today": 0.915,
-        "return_30d": -19.03,
+        "market_cap": 433659337,
+        "close_30d": 1.07,
+        "close_today": 0.87,
+        "return_30d": -18.69,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "C05.SI": {
-        "market_cap": 39871334,
-        "close_30d": 0.525,
+        "market_cap": 35314610,
+        "close_30d": 0.465,
         "close_today": 0.465,
-        "return_30d": -11.43,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "QES.SI": {
-        "market_cap": 567262766,
-        "close_30d": 0.595,
+        "market_cap": 552962024,
+        "close_30d": 0.58,
         "close_today": 0.625,
-        "return_30d": 5.04,
+        "return_30d": 7.76,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S44.SI": {
-        "market_cap": 142443000,
-        "close_30d": 1.2,
-        "close_today": 1.32,
-        "return_30d": 10.0,
+        "market_cap": 138881925,
+        "close_30d": 1.17,
+        "close_today": 1.31,
+        "return_30d": 11.97,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2564,34 +2564,34 @@
         "exclusion_reason": null
       },
       "41T.SI": {
-        "market_cap": 4600046,
-        "close_30d": 0.003,
+        "market_cap": 6133395,
+        "close_30d": 0.004,
         "close_today": 0.003,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BTG.SI": {
-        "market_cap": 112643677,
-        "close_30d": 0.41,
-        "close_today": 0.45,
-        "return_30d": 9.76,
+        "market_cap": 109896271,
+        "close_30d": 0.4,
+        "close_today": 0.37,
+        "return_30d": -7.5,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ZBA.SI": {
-        "market_cap": 110111536,
+        "market_cap": 109704451,
         "close_30d": 0.37,
-        "close_today": 0.375,
-        "return_30d": 1.35,
+        "close_today": 0.39,
+        "return_30d": 5.41,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "KUO.SI": {
-        "market_cap": 292471375,
-        "close_30d": 0.051,
-        "close_today": 0.044,
-        "return_30d": -13.73,
+        "market_cap": 281001909,
+        "close_30d": 0.049,
+        "close_today": 0.049,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2604,26 +2604,26 @@
         "exclusion_reason": null
       },
       "C8R.SI": {
-        "market_cap": 27838216,
-        "close_30d": 0.014,
+        "market_cap": 29826660,
+        "close_30d": 0.015,
         "close_today": 0.011,
-        "return_30d": -21.43,
+        "return_30d": -26.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "A7RU.SI": {
-        "market_cap": 2982310090,
-        "close_30d": 0.49,
-        "close_today": 0.495,
-        "return_30d": 1.02,
+        "market_cap": 2951878355,
+        "close_30d": 0.485,
+        "close_today": 0.5,
+        "return_30d": 3.09,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BEI.SI": {
-        "market_cap": 38602622,
-        "close_30d": 0.725,
-        "close_today": 0.775,
-        "return_30d": 6.9,
+        "market_cap": 37803947,
+        "close_30d": 0.71,
+        "close_today": 0.77,
+        "return_30d": 8.45,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2636,10 +2636,10 @@
         "exclusion_reason": null
       },
       "BAZ.SI": {
-        "market_cap": 17842998,
-        "close_30d": 0.22,
+        "market_cap": 21087180,
+        "close_30d": 0.26,
         "close_today": 0.26,
-        "return_30d": 18.18,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2652,10 +2652,10 @@
         "exclusion_reason": null
       },
       "NPW.SI": {
-        "market_cap": 421085594,
-        "close_30d": 0.515,
-        "close_today": 0.46,
-        "return_30d": -10.68,
+        "market_cap": 398333959,
+        "close_30d": 0.48,
+        "close_today": 0.5,
+        "return_30d": 4.17,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2668,50 +2668,50 @@
         "exclusion_reason": null
       },
       "N02.SI": {
-        "market_cap": 343673578,
-        "close_30d": 0.92,
-        "close_today": 0.835,
-        "return_30d": -9.24,
+        "market_cap": 326863457,
+        "close_30d": 0.875,
+        "close_today": 0.885,
+        "return_30d": 1.14,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5FX.SI": {
-        "market_cap": 6909878,
-        "close_30d": 0.004,
-        "close_today": 0.004,
+        "market_cap": 5182409,
+        "close_30d": 0.003,
+        "close_today": 0.003,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "N32.SI": {
-        "market_cap": 8784950,
-        "close_30d": 0.025,
-        "close_today": 0.028,
-        "return_30d": 12.0,
+        "market_cap": 14055920,
+        "close_30d": 0.04,
+        "close_today": 0.03,
+        "return_30d": -25.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "P52.SI": {
-        "market_cap": 1112302665,
-        "close_30d": 1.59,
-        "close_today": 1.58,
-        "return_30d": -0.63,
+        "market_cap": 1091315823,
+        "close_30d": 1.56,
+        "close_today": 1.59,
+        "return_30d": 1.92,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Y8E.SI": {
-        "market_cap": 50184718,
-        "close_30d": 0.15,
-        "close_today": 0.098,
-        "return_30d": -34.67,
+        "market_cap": 46839070,
+        "close_30d": 0.14,
+        "close_today": 0.125,
+        "return_30d": -10.71,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5MD.SI": {
         "market_cap": 31860000,
         "close_30d": 0.295,
-        "close_today": 0.295,
-        "return_30d": 0.0,
+        "close_today": 0.26,
+        "return_30d": -11.86,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2724,15 +2724,15 @@
         "exclusion_reason": null
       },
       "NC2.SI": {
-        "market_cap": 1379404103,
-        "close_30d": 0.84,
-        "close_today": 0.61,
-        "return_30d": -27.38,
+        "market_cap": 1229181880,
+        "close_30d": 0.82,
+        "close_today": 0.67,
+        "return_30d": -18.29,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "STG.SI": {
-        "market_cap": 1062881426,
+        "market_cap": 969969596,
         "close_30d": 0.385,
         "close_today": 0.385,
         "return_30d": 0.0,
@@ -2740,18 +2740,18 @@
         "exclusion_reason": null
       },
       "S20.SI": {
-        "market_cap": 702993097,
-        "close_30d": 1.45,
-        "close_today": 1.39,
-        "return_30d": -4.14,
+        "market_cap": 698144869,
+        "close_30d": 1.44,
+        "close_today": 1.42,
+        "return_30d": -1.39,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5F7.SI": {
         "market_cap": 36735763,
         "close_30d": 0.014,
-        "close_today": 0.014,
-        "return_30d": 0.0,
+        "close_today": 0.013,
+        "return_30d": -7.14,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2761,127 +2761,127 @@
   {
     "Infrastructures": {
       "C52.SI": {
-        "market_cap": 2772452487,
-        "close_30d": 1.28,
+        "market_cap": 2815772057,
+        "close_30d": 1.3,
         "close_today": 1.22,
-        "return_30d": -4.69,
+        "return_30d": -6.15,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "CJLU.SI": {
-        "market_cap": 3624183123,
-        "close_30d": 0.93,
+        "market_cap": 3643667978,
+        "close_30d": 0.935,
         "close_today": 0.915,
-        "return_30d": -1.61,
+        "return_30d": -2.14,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S58.SI": {
-        "market_cap": 5499949311,
-        "close_30d": 3.7,
-        "close_today": 3.64,
-        "return_30d": -1.62,
+        "market_cap": 5336437305,
+        "close_30d": 3.59,
+        "close_today": 3.55,
+        "return_30d": -1.11,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S59.SI": {
-        "market_cap": 3281310893,
-        "close_30d": 2.93,
-        "close_today": 2.76,
-        "return_30d": -5.8,
+        "market_cap": 3269699868,
+        "close_30d": 2.92,
+        "close_today": 2.75,
+        "return_30d": -5.82,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Z74.SI": {
-        "market_cap": 66420414574,
-        "close_30d": 4.08,
-        "close_today": 4.33,
-        "return_30d": 6.13,
+        "market_cap": 67885570777,
+        "close_30d": 4.17,
+        "close_today": 4.11,
+        "return_30d": -1.44,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Z77.SI": {
-        "market_cap": 66420414574,
-        "close_30d": 4.07,
-        "close_today": 4.32,
-        "return_30d": 6.14,
+        "market_cap": 67885570777,
+        "close_30d": 4.16,
+        "close_today": 4.1,
+        "return_30d": -1.44,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BS6.SI": {
-        "market_cap": 18851472363,
-        "close_30d": 4.79,
-        "close_today": 4.24,
-        "return_30d": -11.48,
+        "market_cap": 18890828256,
+        "close_30d": 4.8,
+        "close_today": 4.27,
+        "return_30d": -11.04,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -1.62
+      "sector_median": -2.14
     }
   },
   {
     "REIT": {
       "O5RU.SI": {
-        "market_cap": 1104675601,
-        "close_30d": 1.34,
-        "close_today": 1.3,
-        "return_30d": -2.99,
+        "market_cap": 1145894840,
+        "close_30d": 1.39,
+        "close_today": 1.32,
+        "return_30d": -5.04,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "XZL.SI": {
-        "market_cap": 167108646,
-        "close_30d": 0.290138,
-        "close_today": 0.23211,
-        "return_30d": -20.0,
+        "market_cap": 170742117,
+        "close_30d": 0.29762,
+        "close_today": 0.220184,
+        "return_30d": -26.02,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "M1GU.SI": {
-        "market_cap": 528775963,
-        "close_30d": 0.47,
+        "market_cap": 540026516,
+        "close_30d": 0.48,
         "close_today": 0.48,
-        "return_30d": 2.13,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BMGU.SI": {
         "market_cap": 239017196,
         "close_30d": 0.46,
-        "close_today": 0.475,
-        "return_30d": 3.26,
+        "close_today": 0.41,
+        "return_30d": -10.87,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "J85.SI": {
-        "market_cap": 896527800,
-        "close_30d": 0.7,
-        "close_today": 0.655,
-        "return_30d": -6.43,
+        "market_cap": 909335340,
+        "close_30d": 0.71,
+        "close_today": 0.645,
+        "return_30d": -9.15,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "A17U.SI": {
-        "market_cap": 10889567690,
-        "close_30d": 2.18,
-        "close_today": 2.11,
-        "return_30d": -3.21,
+        "market_cap": 11339136998,
+        "close_30d": 2.27,
+        "close_today": 2.09,
+        "return_30d": -7.93,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "HMN.SI": {
-        "market_cap": 3138919525,
-        "close_30d": 0.815,
-        "close_today": 0.83,
-        "return_30d": 1.84,
+        "market_cap": 3215948225,
+        "close_30d": 0.835,
+        "close_today": 0.82,
+        "return_30d": -1.8,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AU8U.SI": {
-        "market_cap": 1036718612,
-        "close_30d": 0.59,
+        "market_cap": 1063075865,
+        "close_30d": 0.605,
         "close_today": 0.58,
-        "return_30d": -1.69,
+        "return_30d": -4.13,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -2894,138 +2894,138 @@
         "exclusion_reason": null
       },
       "C38U.SI": {
-        "market_cap": 17815289144,
-        "close_30d": 2.26,
-        "close_today": 2.33,
-        "return_30d": 3.1,
+        "market_cap": 18367090135,
+        "close_30d": 2.33,
+        "close_today": 2.26,
+        "return_30d": -3.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "8C8U.SI": {
-        "market_cap": 1814379787,
-        "close_30d": 1.05,
-        "close_today": 1.02,
-        "return_30d": -2.86,
+        "market_cap": 1848939402,
+        "close_30d": 1.07,
+        "close_today": 1.03,
+        "return_30d": -3.74,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "DHLU.SI": {
-        "market_cap": 284142830,
-        "close_30d": 0.405,
+        "market_cap": 298174575,
+        "close_30d": 0.425,
         "close_today": 0.415,
-        "return_30d": 2.47,
+        "return_30d": -2.35,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "DCRU.SI": {
-        "market_cap": 730092870,
-        "close_30d": 0.56738,
-        "close_today": 0.573828,
-        "return_30d": 1.14,
+        "market_cap": 771213828,
+        "close_30d": 0.60171,
+        "close_today": 0.543984,
+        "return_30d": -9.59,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "9A4U.SI": {
-        "market_cap": 1502987335,
-        "close_30d": 1.86,
-        "close_today": 2.02,
-        "return_30d": 8.6,
+        "market_cap": 1648437722,
+        "close_30d": 2.04,
+        "close_today": 1.97,
+        "return_30d": -3.43,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "MXNU.SI": {
-        "market_cap": 342612722,
-        "close_30d": 0.50742,
-        "close_today": 0.498963,
-        "return_30d": -1.67,
+        "market_cap": 345560921,
+        "close_30d": 0.5052,
+        "close_today": 0.486823,
+        "return_30d": -3.64,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "MENU.SI": {
         "market_cap": null,
         "close_30d": 0.52,
-        "close_today": 0.5,
-        "return_30d": -3.85,
+        "close_today": 0.49,
+        "return_30d": -5.77,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Q5T.SI": {
-        "market_cap": 1029072000,
-        "close_30d": 0.5,
-        "close_today": 0.5,
-        "return_30d": 0.0,
+        "market_cap": 1059944160,
+        "close_30d": 0.515,
+        "close_today": 0.475,
+        "return_30d": -7.77,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AW9U.SI": {
-        "market_cap": 382179656,
-        "close_30d": 0.18,
-        "close_today": 0.154,
-        "return_30d": -14.44,
+        "market_cap": 375809995,
+        "close_30d": 0.177,
+        "close_today": 0.149,
+        "return_30d": -15.82,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "J69U.SI": {
-        "market_cap": 4338026381,
-        "close_30d": 2.12,
-        "close_today": 2.14,
-        "return_30d": 0.94,
+        "market_cap": 4378951158,
+        "close_30d": 2.14,
+        "close_today": 2.07,
+        "return_30d": -3.27,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BUOU.SI": {
-        "market_cap": 3370619097,
-        "close_30d": 0.885,
-        "close_today": 0.825,
-        "return_30d": -6.78,
+        "market_cap": 3465834326,
+        "close_30d": 0.91,
+        "close_today": 0.8,
+        "return_30d": -12.09,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "UD1U.SI": {
-        "market_cap": 221898198,
-        "close_30d": 0.165,
+        "market_cap": 219208523,
+        "close_30d": 0.163,
         "close_today": 0.161,
-        "return_30d": -2.42,
+        "return_30d": -1.23,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "8U7U.SI": {
-        "market_cap": 246227734,
-        "close_30d": 0.181158,
-        "close_today": 0.181158,
-        "return_30d": 0.0,
+        "market_cap": 247708401,
+        "close_30d": 0.179776,
+        "close_today": 0.179277,
+        "return_30d": -0.28,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AJBU.SI": {
-        "market_cap": 5710068430,
-        "close_30d": 2.08,
-        "close_today": 2.08,
-        "return_30d": 0.0,
+        "market_cap": 5929686447,
+        "close_30d": 2.16,
+        "close_today": 2.02,
+        "return_30d": -6.48,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "CMOU.SI": {
-        "market_cap": 193895400,
-        "close_30d": 0.186978,
-        "close_today": 0.177951,
-        "return_30d": -4.83,
+        "market_cap": 192467950,
+        "close_30d": 0.186336,
+        "close_today": 0.180033,
+        "return_30d": -3.38,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "K71U.SI": {
-        "market_cap": 3983962117,
-        "close_30d": 0.8,
-        "close_today": 0.825,
-        "return_30d": 3.12,
+        "market_cap": 4169307149,
+        "close_30d": 0.835,
+        "close_today": 0.795,
+        "return_30d": -4.79,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "JYEU.SI": {
-        "market_cap": 1805316622,
-        "close_30d": 0.54,
-        "close_today": 0.545,
-        "return_30d": 0.93,
+        "market_cap": 1838748412,
+        "close_30d": 0.55,
+        "close_today": 0.555,
+        "return_30d": 0.91,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3038,122 +3038,122 @@
         "exclusion_reason": null
       },
       "BTOU.SI": {
-        "market_cap": 75059710,
-        "close_30d": 0.042554,
-        "close_today": 0.042554,
-        "return_30d": 0.0,
+        "market_cap": 75024534,
+        "close_30d": 0.042702,
+        "close_today": 0.044037,
+        "return_30d": 3.13,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ME8U.SI": {
-        "market_cap": 4969140746,
-        "close_30d": 1.74,
-        "close_today": 1.66,
-        "return_30d": -4.6,
+        "market_cap": 4940582465,
+        "close_30d": 1.73,
+        "close_today": 1.64,
+        "return_30d": -5.2,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "M44U.SI": {
-        "market_cap": 5498706325,
-        "close_30d": 1.07,
-        "close_today": 1.04,
-        "return_30d": -2.8,
+        "market_cap": 5652875661,
+        "close_30d": 1.1,
+        "close_today": 1.01,
+        "return_30d": -8.18,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "N2IU.SI": {
-        "market_cap": 6028112523,
-        "close_30d": 1.14,
-        "close_today": 1.12,
-        "return_30d": -1.75,
+        "market_cap": 6186747063,
+        "close_30d": 1.17,
+        "close_today": 1.1,
+        "return_30d": -5.98,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "NTDU.SI": {
-        "market_cap": 1153336262,
-        "close_30d": 1.115418,
-        "close_today": 1.147655,
-        "return_30d": 2.89,
+        "market_cap": 1226094914,
+        "close_30d": 1.19048,
+        "close_today": 1.178632,
+        "return_30d": -1.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "TS0U.SI": {
-        "market_cap": 1883981264,
-        "close_30d": 0.34,
-        "close_today": 0.345,
-        "return_30d": 1.47,
+        "market_cap": 1911686871,
+        "close_30d": 0.345,
+        "close_today": 0.34,
+        "return_30d": -1.45,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "C2PU.SI": {
-        "market_cap": 2591167390,
-        "close_30d": 3.97,
-        "close_today": 3.98,
-        "return_30d": 0.25,
+        "market_cap": 2610748000,
+        "close_30d": 4.0,
+        "close_today": 3.94,
+        "return_30d": -1.5,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "OXMU.SI": {
-        "market_cap": 187718524,
-        "close_30d": 0.131529,
-        "close_today": 0.131529,
-        "return_30d": 0.0,
+        "market_cap": 194988613,
+        "close_30d": 0.137164,
+        "close_today": 0.12952,
+        "return_30d": -5.57,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "CRPU.SI": {
-        "market_cap": 748656566,
-        "close_30d": 0.59,
-        "close_today": 0.595,
-        "return_30d": 0.85,
+        "market_cap": 774034755,
+        "close_30d": 0.61,
+        "close_today": 0.605,
+        "return_30d": -0.82,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "P40U.SI": {
-        "market_cap": 1149594583,
-        "close_30d": 0.495,
-        "close_today": 0.48,
-        "return_30d": -3.03,
+        "market_cap": 1186920609,
+        "close_30d": 0.51,
+        "close_today": 0.47,
+        "return_30d": -7.84,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "SEB.SI": {
-        "market_cap": 1130474520,
-        "close_30d": 2.03,
-        "close_today": 2.05,
-        "return_30d": 0.99,
+        "market_cap": 1141612200,
+        "close_30d": 2.05,
+        "close_today": 2.04,
+        "return_30d": -0.49,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "SET.SI": {
-        "market_cap": 1131124961,
-        "close_30d": 2.009726,
-        "close_today": 2.052185,
-        "return_30d": 2.11,
+        "market_cap": 1145939189,
+        "close_30d": 2.008435,
+        "close_today": 2.058882,
+        "return_30d": 2.51,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "T82U.SI": {
-        "market_cap": 3994090869,
-        "close_30d": 1.35,
-        "close_today": 1.3,
-        "return_30d": -3.7,
+        "market_cap": 4053262585,
+        "close_30d": 1.37,
+        "close_today": 1.27,
+        "return_30d": -7.3,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "UIBU.SI": {
-        "market_cap": 1073526664,
-        "close_30d": 0.785,
-        "close_today": 0.735,
-        "return_30d": -6.37,
+        "market_cap": 1067748351,
+        "close_30d": 0.78,
+        "close_today": 0.725,
+        "return_30d": -7.05,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ODBU.SI": {
-        "market_cap": 332060555,
-        "close_30d": 0.548038,
-        "close_today": 0.548038,
-        "return_30d": 0.0,
+        "market_cap": 351428758,
+        "close_30d": 0.5823,
+        "close_today": 0.55046,
+        "return_30d": -5.47,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3165,56 +3165,56 @@
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": 0.0
+      "sector_median": -4.13
     }
   },
   {
     "Industrials": {
       "9DC.SI": {
-        "market_cap": 87725000,
-        "close_30d": 0.605,
+        "market_cap": 87000000,
+        "close_30d": 0.6,
         "close_today": 0.61,
-        "return_30d": 0.83,
+        "return_30d": 1.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BQC.SI": {
-        "market_cap": 22001604,
-        "close_30d": 0.082,
-        "close_today": 0.11,
-        "return_30d": 34.15,
+        "market_cap": 27367849,
+        "close_30d": 0.102,
+        "close_today": 0.108,
+        "return_30d": 5.88,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ALK.SI": {
-        "market_cap": 63435918,
-        "close_30d": 0.42,
-        "close_today": 0.485,
-        "return_30d": 15.48,
+        "market_cap": 61925539,
+        "close_30d": 0.41,
+        "close_today": 0.475,
+        "return_30d": 15.85,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "A04.SI": {
-        "market_cap": 246967914,
-        "close_30d": 0.24,
-        "close_today": 0.215,
-        "return_30d": -10.42,
+        "market_cap": 267548573,
+        "close_30d": 0.26,
+        "close_today": 0.2,
+        "return_30d": -23.08,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "570.SI": {
-        "market_cap": 18250890,
-        "close_30d": 0.175,
+        "market_cap": 18772344,
+        "close_30d": 0.18,
         "close_today": 0.171,
-        "return_30d": -2.29,
+        "return_30d": -5.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5FW.SI": {
-        "market_cap": 11343642,
-        "close_30d": 0.024,
+        "market_cap": 11816294,
+        "close_30d": 0.025,
         "close_today": 0.02,
-        "return_30d": -16.67,
+        "return_30d": -20.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3245,16 +3245,16 @@
       "XVG.SI": {
         "market_cap": 35718390,
         "close_30d": 0.2,
-        "close_today": 0.2,
-        "return_30d": 0.0,
+        "close_today": 0.195,
+        "return_30d": -2.5,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "TATD.SI": {
         "market_cap": null,
-        "close_30d": 2.25,
+        "close_30d": 2.26,
         "close_today": 2.32,
-        "return_30d": 3.11,
+        "return_30d": 2.65,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3269,80 +3269,80 @@
       "53W.SI": {
         "market_cap": 57996809,
         "close_30d": 0.215,
-        "close_today": 0.215,
-        "return_30d": 0.0,
+        "close_today": 0.23,
+        "return_30d": 6.98,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1AZ.SI": {
-        "market_cap": 57227923,
-        "close_30d": 0.245,
+        "market_cap": 54892090,
+        "close_30d": 0.235,
         "close_today": 0.22,
-        "return_30d": -10.2,
+        "return_30d": -6.38,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "KJ5.SI": {
-        "market_cap": 61898153,
-        "close_30d": 0.192,
-        "close_today": 0.187,
-        "return_30d": -2.6,
+        "market_cap": 59319064,
+        "close_30d": 0.184,
+        "close_today": 0.186,
+        "return_30d": 1.09,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BQN.SI": {
         "market_cap": 25499998,
         "close_30d": 0.085,
-        "close_today": 0.083,
-        "return_30d": -2.35,
+        "close_today": 0.073,
+        "return_30d": -14.12,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "F9D.SI": {
-        "market_cap": 864136366,
-        "close_30d": 1.67,
-        "close_today": 1.66,
-        "return_30d": -0.6,
+        "market_cap": 848612958,
+        "close_30d": 1.64,
+        "close_today": 1.6,
+        "return_30d": -2.44,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AWC.SI": {
-        "market_cap": 18261291,
-        "close_30d": 0.515,
-        "close_today": 0.58,
-        "return_30d": 12.62,
+        "market_cap": 18438585,
+        "close_30d": 0.52,
+        "close_today": 0.525,
+        "return_30d": 0.96,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5EB.SI": {
-        "market_cap": 11084440,
-        "close_30d": 0.055,
-        "close_today": 0.055,
-        "return_30d": 0.0,
+        "market_cap": 10681369,
+        "close_30d": 0.053,
+        "close_today": 0.05,
+        "return_30d": -5.66,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "F83.SI": {
-        "market_cap": 443370500,
-        "close_30d": 0.099,
-        "close_today": 0.096,
-        "return_30d": -3.03,
+        "market_cap": 456805970,
+        "close_30d": 0.102,
+        "close_today": 0.098,
+        "return_30d": -3.92,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "C06.SI": {
-        "market_cap": 34734361,
-        "close_30d": 0.01,
-        "close_today": 0.007,
+        "market_cap": 27787489,
+        "close_30d": 0.008,
+        "close_today": 0.008,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5NV.SI": {
-        "market_cap": 33831457,
-        "close_30d": 0.087,
-        "close_today": 0.075,
-        "return_30d": -13.79,
+        "market_cap": 32664855,
+        "close_30d": 0.084,
+        "close_today": 0.078,
+        "return_30d": -7.14,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3355,18 +3355,18 @@
         "exclusion_reason": null
       },
       "P9D.SI": {
-        "market_cap": 737719553,
-        "close_30d": 1.43,
+        "market_cap": 766630316,
+        "close_30d": 1.5,
         "close_today": 1.33,
-        "return_30d": -6.99,
+        "return_30d": -11.33,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BLR.SI": {
         "market_cap": 3753259,
         "close_30d": 0.04,
-        "close_today": 0.053,
-        "return_30d": 32.5,
+        "close_today": 0.046,
+        "return_30d": 15.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3379,42 +3379,42 @@
         "exclusion_reason": null
       },
       "EGX.SI": {
-        "market_cap": 148797000,
-        "close_30d": 0.66,
-        "close_today": 0.595,
-        "return_30d": -9.85,
+        "market_cap": 147669750,
+        "close_30d": 0.655,
+        "close_today": 0.56,
+        "return_30d": -14.5,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5RC.SI": {
         "market_cap": 7624800,
         "close_30d": 0.036,
-        "close_today": 0.054,
-        "return_30d": 50.0,
+        "close_today": 0.06,
+        "return_30d": 66.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "42Z.SI": {
-        "market_cap": 4846500,
-        "close_30d": 0.045,
-        "close_today": 0.038,
-        "return_30d": -15.56,
+        "market_cap": 4523400,
+        "close_30d": 0.042,
+        "close_today": 0.032,
+        "return_30d": -23.81,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "L23.SI": {
-        "market_cap": 26199792,
-        "close_30d": 0.017,
-        "close_today": 0.015,
-        "return_30d": -11.76,
+        "market_cap": 21576299,
+        "close_30d": 0.014,
+        "close_today": 0.014,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ZKX.SI": {
-        "market_cap": 365757825,
-        "close_30d": 0.73,
-        "close_today": 0.675,
-        "return_30d": -7.53,
+        "market_cap": 343211110,
+        "close_30d": 0.685,
+        "close_today": 0.715,
+        "return_30d": 4.38,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3429,16 +3429,16 @@
       "D8DU.SI": {
         "market_cap": 58345901,
         "close_30d": 0.033,
-        "close_today": 0.033,
-        "return_30d": 0.0,
+        "close_today": 0.032,
+        "return_30d": -3.03,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "F13.SI": {
         "market_cap": 48767665,
         "close_30d": 0.064,
-        "close_today": 0.058,
-        "return_30d": -9.37,
+        "close_today": 0.059,
+        "return_30d": -7.81,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3451,66 +3451,58 @@
         "exclusion_reason": null
       },
       "5VP.SI": {
-        "market_cap": 25413577,
-        "close_30d": 0.054,
-        "close_today": 0.048,
-        "return_30d": -11.11,
+        "market_cap": 24472333,
+        "close_30d": 0.052,
+        "close_today": 0.052,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "595.SI": {
         "market_cap": 55828045,
         "close_30d": 0.065,
-        "close_today": 0.061,
-        "return_30d": -6.15,
+        "close_today": 0.06,
+        "return_30d": -7.69,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "G20.SI": {
-        "market_cap": 261872381,
-        "close_30d": 0.545,
+        "market_cap": 285897370,
+        "close_30d": 0.595,
         "close_today": 0.595,
-        "return_30d": 9.17,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BDX.SI": {
-        "market_cap": 484122205,
-        "close_30d": 0.2,
+        "market_cap": 472019150,
+        "close_30d": 0.195,
         "close_today": 0.205,
-        "return_30d": 2.5,
+        "return_30d": 5.13,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Y06.SI": {
         "market_cap": 15076151,
         "close_30d": 0.016,
-        "close_today": 0.017,
-        "return_30d": 6.25,
+        "close_today": 0.02,
+        "return_30d": 25.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5GZ.SI": {
         "market_cap": 26712908,
         "close_30d": 0.015,
-        "close_today": 0.015,
-        "return_30d": 0.0,
+        "close_today": 0.016,
+        "return_30d": 6.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "CHZ.SI": {
-        "market_cap": 674458117,
-        "close_30d": 0.68,
-        "close_today": 0.665,
-        "return_30d": -2.21,
-        "excluded_from_aggregate": false,
-        "exclusion_reason": null
-      },
-      "5VS.SI": {
-        "market_cap": 273399250,
-        "close_30d": 0.635,
-        "close_today": 0.635,
-        "return_30d": 0.0,
+        "market_cap": 669498866,
+        "close_30d": 0.675,
+        "close_today": 0.66,
+        "return_30d": -2.22,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3533,8 +3525,8 @@
       "J2T.SI": {
         "market_cap": 127483747,
         "close_30d": 0.25,
-        "close_today": 0.225,
-        "return_30d": -10.0,
+        "close_today": 0.215,
+        "return_30d": -14.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3547,66 +3539,66 @@
         "exclusion_reason": null
       },
       "BBP.SI": {
-        "market_cap": 67687018,
-        "close_30d": 1.3,
-        "close_today": 1.25,
-        "return_30d": -3.85,
+        "market_cap": 65083671,
+        "close_30d": 1.25,
+        "close_today": 1.22,
+        "return_30d": -2.4,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "41B.SI": {
-        "market_cap": 96832360,
-        "close_30d": 0.515,
-        "close_today": 0.49,
-        "return_30d": -4.85,
-        "excluded_from_aggregate": false,
-        "exclusion_reason": null
-      },
-      "NS8U.SI": {
-        "market_cap": 2453620979,
-        "close_30d": 0.28369,
-        "close_today": 0.277242,
-        "return_30d": -2.27,
+        "market_cap": 92131760,
+        "close_30d": 0.49,
+        "close_today": 0.475,
+        "return_30d": -3.06,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "P7VU.SI": {
-        "market_cap": 2454943324,
+        "market_cap": 2395909064,
         "close_30d": 0.275,
-        "close_today": 0.275,
-        "return_30d": 0.0,
+        "close_today": 0.27,
+        "return_30d": -1.82,
+        "excluded_from_aggregate": false,
+        "exclusion_reason": null
+      },
+      "NS8U.SI": {
+        "market_cap": 2396733134,
+        "close_30d": 0.27821,
+        "close_today": 0.271992,
+        "return_30d": -2.24,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "42N.SI": {
         "market_cap": 11151414,
         "close_30d": 0.023,
-        "close_today": 0.02,
-        "return_30d": -13.04,
+        "close_today": 0.017,
+        "return_30d": -26.09,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "I07.SI": {
-        "market_cap": 236874239,
-        "close_30d": 0.52,
-        "close_today": 0.5,
-        "return_30d": -3.85,
+        "market_cap": 243707149,
+        "close_30d": 0.535,
+        "close_today": 0.52,
+        "return_30d": -2.8,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5WF.SI": {
-        "market_cap": 44026620,
-        "close_30d": 0.055,
+        "market_cap": 42425652,
+        "close_30d": 0.053,
         "close_today": 0.05,
-        "return_30d": -9.09,
+        "return_30d": -5.66,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "M14.SI": {
         "market_cap": 105730800,
         "close_30d": 0.41,
-        "close_today": 0.415,
-        "return_30d": 1.22,
+        "close_today": 0.41,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3619,90 +3611,90 @@
         "exclusion_reason": null
       },
       "1J4.SI": {
-        "market_cap": 200316650,
-        "close_30d": 0.485,
-        "close_today": 0.44,
-        "return_30d": -9.28,
+        "market_cap": 198251530,
+        "close_30d": 0.48,
+        "close_today": 0.445,
+        "return_30d": -7.29,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "C07.SI": {
-        "market_cap": 9173434244,
-        "close_30d": 23.21,
-        "close_today": 23.65,
-        "return_30d": 1.9,
+        "market_cap": 9386861840,
+        "close_30d": 23.75,
+        "close_today": 23.76,
+        "return_30d": 0.04,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "J36.SI": {
-        "market_cap": 22149080705,
-        "close_30d": 76.248135,
-        "close_today": 77.073415,
-        "return_30d": 1.08,
+        "market_cap": 22929138190,
+        "close_30d": 79.27044,
+        "close_today": 79.732512,
+        "return_30d": 0.58,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "KIN.SI": {
-        "market_cap": 29835000,
-        "close_30d": 0.153,
-        "close_today": 0.13,
-        "return_30d": -15.03,
+        "market_cap": 29640000,
+        "close_30d": 0.152,
+        "close_today": 0.101,
+        "return_30d": -33.55,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ER0.SI": {
         "market_cap": 148131267,
         "close_30d": 0.26,
-        "close_today": 0.27,
-        "return_30d": 3.85,
+        "close_today": 0.265,
+        "return_30d": 1.92,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5TT.SI": {
         "market_cap": 25146070,
         "close_30d": 0.107,
-        "close_today": 0.081,
-        "return_30d": -24.3,
+        "close_today": 0.08,
+        "return_30d": -25.23,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BN4.SI": {
-        "market_cap": 18155001286,
-        "close_30d": 10.13,
-        "close_today": 8.44,
-        "return_30d": -16.68,
+        "market_cap": 17832405014,
+        "close_30d": 9.95,
+        "close_today": 8.59,
+        "return_30d": -13.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "554.SI": {
-        "market_cap": 30734149,
-        "close_30d": 0.04,
-        "close_today": 0.038,
-        "return_30d": -5.0,
+        "market_cap": 31502503,
+        "close_30d": 0.041,
+        "close_today": 0.039,
+        "return_30d": -4.88,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5MZ.SI": {
-        "market_cap": 107310834,
-        "close_30d": 0.535,
-        "close_today": 0.5,
-        "return_30d": -6.54,
+        "market_cap": 104302119,
+        "close_30d": 0.52,
+        "close_today": 0.51,
+        "return_30d": -1.92,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5HV.SI": {
-        "market_cap": 200093685,
-        "close_30d": 0.071,
-        "close_today": 0.048,
-        "return_30d": -32.39,
+        "market_cap": 163456813,
+        "close_30d": 0.058,
+        "close_today": 0.053,
+        "return_30d": -8.62,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "K75.SI": {
-        "market_cap": 80429524,
-        "close_30d": 0.195,
-        "close_today": 0.173,
-        "return_30d": -11.28,
+        "market_cap": 79192147,
+        "close_30d": 0.192,
+        "close_today": 0.184,
+        "return_30d": -4.17,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3733,71 +3725,71 @@
       "LS9.SI": {
         "market_cap": 13813905,
         "close_30d": 0.009,
-        "close_today": 0.006,
+        "close_today": 0.007,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Q0X.SI": {
-        "market_cap": 106909497,
-        "close_30d": 0.071,
-        "close_today": 0.064,
-        "return_30d": -9.86,
+        "market_cap": 100886427,
+        "close_30d": 0.067,
+        "close_today": 0.063,
+        "return_30d": -5.97,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BFT.SI": {
-        "market_cap": 47936307,
-        "close_30d": 0.265,
-        "close_today": 0.25,
-        "return_30d": -5.66,
+        "market_cap": 44318472,
+        "close_30d": 0.245,
+        "close_today": 0.225,
+        "return_30d": -8.16,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "LMS.SI": {
-        "market_cap": 57655109,
-        "close_30d": 0.35,
+        "market_cap": 58478753,
+        "close_30d": 0.355,
         "close_today": 0.355,
-        "return_30d": 1.43,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "LCC.SI": {
-        "market_cap": 198000000,
-        "close_30d": 0.3,
-        "close_today": 0.245,
-        "return_30d": -18.33,
+        "market_cap": 178200000,
+        "close_30d": 0.27,
+        "close_today": 0.255,
+        "return_30d": -5.56,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "L19.SI": {
-        "market_cap": 207916766,
-        "close_30d": 0.555,
-        "close_today": 0.455,
-        "return_30d": -18.02,
+        "market_cap": 209789890,
+        "close_30d": 0.56,
+        "close_today": 0.45,
+        "return_30d": -19.64,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5LY.SI": {
         "market_cap": 438384576,
         "close_30d": 0.112,
-        "close_today": 0.095,
-        "return_30d": -15.18,
+        "close_today": 0.1,
+        "return_30d": -10.71,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "V3M.SI": {
         "market_cap": 5764892,
         "close_30d": 0.043,
-        "close_today": 0.025,
-        "return_30d": -41.86,
+        "close_today": 0.042,
+        "return_30d": -2.33,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "M03.SI": {
-        "market_cap": 5802462,
-        "close_30d": 0.005,
-        "close_today": 0.006,
+        "market_cap": 6962955,
+        "close_30d": 0.006,
+        "close_today": 0.005,
         "return_30d": null,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
@@ -3805,8 +3797,8 @@
       "1V3.SI": {
         "market_cap": 31310499,
         "close_30d": 0.09,
-        "close_today": 0.088,
-        "return_30d": -2.22,
+        "close_today": 0.091,
+        "return_30d": 1.11,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3819,66 +3811,66 @@
         "exclusion_reason": null
       },
       "1MZ.SI": {
-        "market_cap": 330917112,
-        "close_30d": 0.825,
+        "market_cap": 324900437,
+        "close_30d": 0.81,
         "close_today": 0.755,
-        "return_30d": -8.48,
+        "return_30d": -6.79,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "G0I.SI": {
-        "market_cap": 125869318,
-        "close_30d": 0.52,
-        "close_today": 0.57,
-        "return_30d": 9.62,
+        "market_cap": 129500164,
+        "close_30d": 0.535,
+        "close_today": 0.55,
+        "return_30d": 2.8,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5IF.SI": {
         "market_cap": 12021503,
         "close_30d": 0.048,
-        "close_today": 0.041,
-        "return_30d": -14.58,
+        "close_today": 0.042,
+        "return_30d": -12.5,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "MR7.SI": {
         "market_cap": 190945344,
         "close_30d": 0.48,
-        "close_today": 0.485,
-        "return_30d": 1.04,
+        "close_today": 0.48,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5CF.SI": {
-        "market_cap": 333053169,
-        "close_30d": 0.62,
+        "market_cap": 349168645,
+        "close_30d": 0.65,
         "close_today": 0.605,
-        "return_30d": -2.42,
+        "return_30d": -6.92,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1B6.SI": {
-        "market_cap": 11598791,
-        "close_30d": 0.027,
+        "market_cap": 12028376,
+        "close_30d": 0.028,
         "close_today": 0.025,
-        "return_30d": -7.41,
+        "return_30d": -10.71,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "HQU.SI": {
-        "market_cap": 471900000,
-        "close_30d": 1.1,
-        "close_today": 0.98,
-        "return_30d": -10.91,
+        "market_cap": 467610000,
+        "close_30d": 1.09,
+        "close_today": 1.05,
+        "return_30d": -3.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "RXS.SI": {
-        "market_cap": 71513648,
-        "close_30d": 0.049,
-        "close_today": 0.046,
-        "return_30d": -6.12,
+        "market_cap": 68594724,
+        "close_30d": 0.047,
+        "close_today": 0.045,
+        "return_30d": -4.26,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3891,82 +3883,82 @@
         "exclusion_reason": null
       },
       "583.SI": {
-        "market_cap": 9372282,
-        "close_30d": 0.024,
+        "market_cap": 8981770,
+        "close_30d": 0.023,
         "close_today": 0.023,
-        "return_30d": -4.17,
-        "excluded_from_aggregate": false,
-        "exclusion_reason": null
-      },
-      "NEX.SI": {
-        "market_cap": 59390913,
-        "close_30d": 0.199,
-        "close_today": 0.199,
         "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
+      "NEX.SI": {
+        "market_cap": 59689360,
+        "close_30d": 0.2,
+        "close_today": 0.194,
+        "return_30d": -3.0,
+        "excluded_from_aggregate": false,
+        "exclusion_reason": null
+      },
       "V7R.SI": {
-        "market_cap": 132500000,
-        "close_30d": 0.265,
-        "close_today": 0.27,
-        "return_30d": 1.89,
+        "market_cap": 140000000,
+        "close_30d": 0.28,
+        "close_today": 0.28,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "566.SI": {
-        "market_cap": 68359582,
-        "close_30d": 0.112,
+        "market_cap": 65918168,
+        "close_30d": 0.108,
         "close_today": 0.11,
-        "return_30d": -1.79,
+        "return_30d": 1.85,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1E3.SI": {
-        "market_cap": 26771708,
-        "close_30d": 0.084,
-        "close_today": 0.06,
-        "return_30d": -28.57,
+        "market_cap": 27801389,
+        "close_30d": 0.081,
+        "close_today": 0.074,
+        "return_30d": -8.64,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BRD.SI": {
-        "market_cap": 15488415,
-        "close_30d": 0.038,
+        "market_cap": 15080826,
+        "close_30d": 0.037,
         "close_today": 0.036,
-        "return_30d": -5.26,
+        "return_30d": -2.7,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "43B.SI": {
-        "market_cap": 25600128,
-        "close_30d": 0.064,
-        "close_today": 0.055,
-        "return_30d": -14.06,
+        "market_cap": 24400122,
+        "close_30d": 0.061,
+        "close_today": 0.062,
+        "return_30d": 1.64,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "U96.SI": {
-        "market_cap": 10415424579,
-        "close_30d": 5.85,
-        "close_today": 5.58,
-        "return_30d": -4.62,
+        "market_cap": 10451032868,
+        "close_30d": 5.87,
+        "close_today": 5.71,
+        "return_30d": -2.73,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5EW.SI": {
-        "market_cap": 8166820,
-        "close_30d": 0.03,
-        "close_today": 0.017,
-        "return_30d": -43.33,
+        "market_cap": 7736987,
+        "close_30d": 0.036,
+        "close_today": 0.015,
+        "return_30d": -58.33,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "SES.SI": {
         "market_cap": 9011641,
         "close_30d": 0.039,
-        "close_today": 0.029,
-        "return_30d": -25.64,
+        "close_today": 0.034,
+        "return_30d": -12.82,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -3979,42 +3971,42 @@
         "exclusion_reason": null
       },
       "SGR.SI": {
-        "market_cap": 25144506,
-        "close_30d": 0.152,
+        "market_cap": 27007062,
+        "close_30d": 0.145,
         "close_today": 0.143,
-        "return_30d": -5.92,
+        "return_30d": -1.38,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BKA.SI": {
         "market_cap": 59812775,
         "close_30d": 0.55,
-        "close_today": 0.55,
-        "return_30d": 0.0,
+        "close_today": 0.68,
+        "return_30d": 23.64,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S08.SI": {
         "market_cap": 641940624,
         "close_30d": 0.285,
-        "close_today": 0.275,
-        "return_30d": -3.51,
+        "close_today": 0.26,
+        "return_30d": -8.77,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S63.SI": {
-        "market_cap": 31734593630,
-        "close_30d": 10.18,
-        "close_today": 8.73,
-        "return_30d": -14.24,
+        "market_cap": 30799389496,
+        "close_30d": 9.88,
+        "close_today": 9.01,
+        "return_30d": -8.81,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ZQM.SI": {
-        "market_cap": 357406659,
-        "close_30d": 0.54,
-        "close_today": 0.49,
-        "return_30d": -9.26,
+        "market_cap": 347478696,
+        "close_30d": 0.525,
+        "close_today": 0.5,
+        "return_30d": -4.76,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4027,18 +4019,18 @@
         "exclusion_reason": null
       },
       "PA3.SI": {
-        "market_cap": 46139463,
-        "close_30d": 0.078,
+        "market_cap": 55603968,
+        "close_30d": 0.094,
         "close_today": 0.071,
-        "return_30d": -8.97,
+        "return_30d": -24.47,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "500.SI": {
-        "market_cap": 230130920,
-        "close_30d": 0.5,
-        "close_today": 0.48,
-        "return_30d": -4.0,
+        "market_cap": 234733538,
+        "close_30d": 0.51,
+        "close_today": 0.485,
+        "return_30d": -4.9,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4051,10 +4043,10 @@
         "exclusion_reason": null
       },
       "BQM.SI": {
-        "market_cap": 205174198,
-        "close_30d": 0.885,
-        "close_today": 0.79,
-        "return_30d": -10.73,
+        "market_cap": 199378317,
+        "close_30d": 0.86,
+        "close_today": 0.785,
+        "return_30d": -8.72,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4069,24 +4061,24 @@
       "BFU.SI": {
         "market_cap": 23125232,
         "close_30d": 0.265,
-        "close_today": 0.26,
-        "return_30d": -1.89,
+        "close_today": 0.205,
+        "return_30d": -22.64,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "CHJ.SI": {
         "market_cap": 73097987,
         "close_30d": 0.93,
-        "close_today": 0.915,
-        "return_30d": -1.61,
+        "close_today": 0.92,
+        "return_30d": -1.08,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ZB9.SI": {
         "market_cap": 51979092,
         "close_30d": 0.44,
-        "close_today": 0.49,
-        "return_30d": 11.36,
+        "close_today": 0.465,
+        "return_30d": 5.68,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4099,26 +4091,26 @@
         "exclusion_reason": null
       },
       "WPC.SI": {
-        "market_cap": 46041576,
-        "close_30d": 0.038,
-        "close_today": 0.032,
-        "return_30d": -15.79,
+        "market_cap": 37560233,
+        "close_30d": 0.032,
+        "close_today": 0.037,
+        "return_30d": 15.62,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "40N.SI": {
         "market_cap": 2430000,
         "close_30d": 0.019,
-        "close_today": 0.019,
-        "return_30d": 0.0,
+        "close_today": 0.021,
+        "return_30d": 10.53,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BIP.SI": {
-        "market_cap": 84361102,
-        "close_30d": 0.125,
-        "close_today": 0.11,
-        "return_30d": -12.0,
+        "market_cap": 83686213,
+        "close_30d": 0.124,
+        "close_today": 0.124,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4131,18 +4123,18 @@
         "exclusion_reason": null
       },
       "WYO.SI": {
-        "market_cap": 42448216,
-        "close_30d": 0.24,
+        "market_cap": 39795203,
+        "close_30d": 0.225,
         "close_today": 0.21,
-        "return_30d": -12.5,
+        "return_30d": -6.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "E3B.SI": {
-        "market_cap": 560739502,
-        "close_30d": 0.61,
-        "close_today": 0.58,
-        "return_30d": -4.92,
+        "market_cap": 565335727,
+        "close_30d": 0.615,
+        "close_today": 0.585,
+        "return_30d": -4.88,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4155,34 +4147,34 @@
         "exclusion_reason": null
       },
       "B49.SI": {
-        "market_cap": 44000000,
-        "close_30d": 0.11,
+        "market_cap": 24400000,
+        "close_30d": 0.061,
         "close_today": 0.148,
-        "return_30d": 34.55,
+        "return_30d": 142.62,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "9PQ.SI": {
-        "market_cap": 118415434,
-        "close_30d": 0.27,
-        "close_today": 0.28,
-        "return_30d": 3.7,
+        "market_cap": 122801191,
+        "close_30d": 0.28,
+        "close_today": 0.275,
+        "return_30d": -1.79,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "SO7.SI": {
-        "market_cap": 18847734415,
-        "close_30d": 3.47139,
-        "close_today": 3.47139,
-        "return_30d": 0.0,
+        "market_cap": 18791624162,
+        "close_30d": 3.483948,
+        "close_today": 3.485742,
+        "return_30d": 0.05,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Z59.SI": {
-        "market_cap": 183045943,
-        "close_30d": 0.076,
-        "close_today": 0.072,
-        "return_30d": -5.26,
+        "market_cap": 185454443,
+        "close_30d": 0.077,
+        "close_today": 0.071,
+        "return_30d": -7.79,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4195,71 +4187,71 @@
         "exclusion_reason": null
       },
       "40W.SI": {
-        "market_cap": 20565959,
-        "close_30d": 0.05,
-        "close_today": 0.037,
-        "return_30d": -26.0,
+        "market_cap": 22622555,
+        "close_30d": 0.055,
+        "close_today": 0.048,
+        "return_30d": -12.73,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5CT.SI": {
-        "market_cap": 19530377,
-        "close_30d": 0.017,
-        "close_today": 0.017,
-        "return_30d": 0.0,
+        "market_cap": 21828068,
+        "close_30d": 0.019,
+        "close_today": 0.018,
+        "return_30d": -5.26,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -4.17
+      "sector_median": -2.9
     }
   },
   {
     "Technology": {
       "LVR.SI": {
-        "market_cap": 114399432,
-        "close_30d": 0.65,
+        "market_cap": 105599476,
+        "close_30d": 0.6,
         "close_today": 0.54,
-        "return_30d": -16.92,
+        "return_30d": -10.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "1Y1.SI": {
-        "market_cap": 29108344,
-        "close_30d": 0.026,
-        "close_today": 0.026,
-        "return_30d": 0.0,
+        "market_cap": 33586550,
+        "close_30d": 0.03,
+        "close_today": 0.028,
+        "return_30d": -6.67,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AWX.SI": {
-        "market_cap": 2725735910,
-        "close_30d": 8.53,
-        "close_today": 6.09,
-        "return_30d": -28.6,
+        "market_cap": 2543594120,
+        "close_30d": 7.96,
+        "close_today": 5.91,
+        "return_30d": -25.75,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "XWA.SI": {
-        "market_cap": 2724267702,
-        "close_30d": 5.28695,
-        "close_today": 5.28695,
-        "return_30d": 0.0,
+        "market_cap": 2544468985,
+        "close_30d": 5.3054,
+        "close_today": 5.31032,
+        "return_30d": 0.09,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AMQ.SI": {
-        "market_cap": 1693684733,
-        "close_30d": 70.5,
-        "close_today": 49.62,
-        "return_30d": -29.62,
+        "market_cap": 1382323668,
+        "close_30d": 55.76,
+        "close_today": 57.98,
+        "return_30d": 3.98,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "A31.SI": {
-        "market_cap": 405635631,
-        "close_30d": 0.111,
-        "close_today": 0.094,
-        "return_30d": -15.32,
+        "market_cap": 416598757,
+        "close_30d": 0.114,
+        "close_today": 0.097,
+        "return_30d": -14.91,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4272,71 +4264,71 @@
         "exclusion_reason": null
       },
       "575.SI": {
-        "market_cap": 60270324,
-        "close_30d": 0.077,
-        "close_today": 0.068,
-        "return_30d": -11.69,
-        "excluded_from_aggregate": false,
-        "exclusion_reason": null
-      },
-      "AVP.SI": {
-        "market_cap": 4460877189,
-        "close_30d": 22.27,
-        "close_today": 22.3,
-        "return_30d": 0.13,
-        "excluded_from_aggregate": false,
-        "exclusion_reason": null
-      },
-      "1R6.SI": {
-        "market_cap": 29248873,
-        "close_30d": 0.18,
-        "close_today": 0.162,
+        "market_cap": 62618518,
+        "close_30d": 0.08,
+        "close_today": 0.072,
         "return_30d": -10.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
+      "AVP.SI": {
+        "market_cap": 4452146223,
+        "close_30d": 21.09,
+        "close_today": 24.09,
+        "return_30d": 14.22,
+        "excluded_from_aggregate": false,
+        "exclusion_reason": null
+      },
+      "1R6.SI": {
+        "market_cap": 29933057,
+        "close_30d": 0.175,
+        "close_today": 0.15,
+        "return_30d": -14.29,
+        "excluded_from_aggregate": false,
+        "exclusion_reason": null
+      },
       "BBW.SI": {
-        "market_cap": 290999932,
-        "close_30d": 9.7,
-        "close_today": 8.28,
-        "return_30d": -14.64,
+        "market_cap": 292499931,
+        "close_30d": 9.75,
+        "close_today": 7.37,
+        "return_30d": -24.41,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "8AZ.SI": {
-        "market_cap": 312576385,
-        "close_30d": 0.405,
-        "close_today": 0.335,
-        "return_30d": -17.28,
+        "market_cap": 293281547,
+        "close_30d": 0.38,
+        "close_today": 0.33,
+        "return_30d": -13.16,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BXE.SI": {
-        "market_cap": 12401807,
-        "close_30d": 0.055,
-        "close_today": 0.03,
-        "return_30d": -45.45,
+        "market_cap": 9019496,
+        "close_30d": 0.04,
+        "close_today": 0.029,
+        "return_30d": -27.5,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "544.SI": {
-        "market_cap": 698156503,
-        "close_30d": 0.955,
-        "close_today": 0.78,
-        "return_30d": -18.32,
+        "market_cap": 731053930,
+        "close_30d": 1.0,
+        "close_today": 0.83,
+        "return_30d": -17.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "42E.SI": {
-        "market_cap": 91466232,
-        "close_30d": 0.44,
-        "close_today": 0.415,
-        "return_30d": -5.68,
+        "market_cap": 89387454,
+        "close_30d": 0.43,
+        "close_today": 0.435,
+        "return_30d": 1.16,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "STC.SI": {
-        "market_cap": 461888112,
+        "market_cap": 486669761,
         "close_30d": 0.18,
         "close_today": 0.18,
         "return_30d": 0.0,
@@ -4344,10 +4336,10 @@
         "exclusion_reason": null
       },
       "C76.SI": {
-        "market_cap": 45757821,
-        "close_30d": 0.65,
-        "close_today": 0.58,
-        "return_30d": -10.77,
+        "market_cap": 45053855,
+        "close_30d": 0.64,
+        "close_today": 0.59,
+        "return_30d": -7.81,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4360,18 +4352,18 @@
         "exclusion_reason": null
       },
       "BIX.SI": {
-        "market_cap": 42255510,
-        "close_30d": 0.255,
+        "market_cap": 40598431,
+        "close_30d": 0.245,
         "close_today": 0.245,
-        "return_30d": -3.92,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "E28.SI": {
-        "market_cap": 1013418400,
-        "close_30d": 2.14,
-        "close_today": 1.58,
-        "return_30d": -26.17,
+        "market_cap": 966082800,
+        "close_30d": 2.04,
+        "close_today": 1.69,
+        "return_30d": -17.16,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4384,42 +4376,42 @@
         "exclusion_reason": null
       },
       "41F.SI": {
-        "market_cap": 11735489,
-        "close_30d": 0.011,
+        "market_cap": 12802352,
+        "close_30d": 0.012,
         "close_today": 0.012,
-        "return_30d": 9.09,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "QS9.SI": {
         "market_cap": 7878204,
         "close_30d": 0.029,
-        "close_today": 0.022,
-        "return_30d": -24.14,
+        "close_today": 0.023,
+        "return_30d": -20.69,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AYN.SI": {
-        "market_cap": 31183677,
-        "close_30d": 0.935,
-        "close_today": 2.17,
-        "return_30d": 132.09,
+        "market_cap": 31850708,
+        "close_30d": 0.955,
+        "close_today": 2.16,
+        "return_30d": 126.18,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "ITS.SI": {
-        "market_cap": 203820000,
-        "close_30d": 0.79,
-        "close_today": 0.74,
-        "return_30d": -6.33,
+        "market_cap": 198660000,
+        "close_30d": 0.77,
+        "close_today": 0.77,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "J03.SI": {
         "market_cap": 17890715,
         "close_30d": 0.017,
-        "close_today": 0.016,
-        "return_30d": -5.88,
+        "close_today": 0.014,
+        "return_30d": -17.65,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4432,39 +4424,39 @@
         "exclusion_reason": null
       },
       "NHD.SI": {
-        "market_cap": 8261704,
-        "close_30d": 0.026,
-        "close_today": 0.027,
-        "return_30d": 3.85,
+        "market_cap": 8897220,
+        "close_30d": 0.028,
+        "close_today": 0.024,
+        "return_30d": -14.29,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "K29.SI": {
-        "market_cap": 53954863,
-        "close_30d": 0.255,
+        "market_cap": 44433417,
+        "close_30d": 0.21,
         "close_today": 0.24,
-        "return_30d": -5.88,
+        "return_30d": 14.29,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "MIM.SI": {
-        "market_cap": null,
-        "close_30d": 1.82,
-        "close_today": 1.27,
-        "return_30d": -30.22,
+        "market_cap": 762300000,
+        "close_30d": 1.54,
+        "close_today": 1.3,
+        "return_30d": -15.58,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "M11.SI": {
-        "market_cap": 6284472,
-        "close_30d": 0.026,
+        "market_cap": 5801051,
+        "close_30d": 0.024,
         "close_today": 0.026,
-        "return_30d": 0.0,
+        "return_30d": 8.33,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "M12.SI": {
-        "market_cap": 4709959182,
+        "market_cap": 4791185484,
         "close_30d": 0.0,
         "close_today": 0.0,
         "return_30d": null,
@@ -4472,42 +4464,42 @@
         "exclusion_reason": null
       },
       "9MT.SI": {
-        "market_cap": 63809040,
-        "close_30d": 0.26,
-        "close_today": 0.2,
-        "return_30d": -23.08,
+        "market_cap": 65036137,
+        "close_30d": 0.265,
+        "close_today": 0.199,
+        "return_30d": -24.91,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5DD.SI": {
-        "market_cap": 358057252,
-        "close_30d": 2.58,
-        "close_today": 2.32,
-        "return_30d": -10.08,
+        "market_cap": 342976496,
+        "close_30d": 2.47,
+        "close_today": 2.4,
+        "return_30d": -2.83,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AWZ.SI": {
-        "market_cap": 229742933,
-        "close_30d": 2.55,
-        "close_today": 2.28,
-        "return_30d": -10.59,
+        "market_cap": 226139122,
+        "close_30d": 2.51,
+        "close_today": 2.3,
+        "return_30d": -8.37,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "MZH.SI": {
-        "market_cap": 541778884,
-        "close_30d": 0.835,
-        "close_today": 0.675,
-        "return_30d": -19.16,
+        "market_cap": 512581220,
+        "close_30d": 0.79,
+        "close_today": 0.725,
+        "return_30d": -8.23,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "N01.SI": {
-        "market_cap": 58265417,
-        "close_30d": 0.161,
-        "close_today": 0.139,
-        "return_30d": -13.66,
+        "market_cap": 54284550,
+        "close_30d": 0.15,
+        "close_today": 0.145,
+        "return_30d": -3.33,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4520,34 +4512,34 @@
         "exclusion_reason": null
       },
       "TVV.SI": {
-        "market_cap": 9236542,
-        "close_30d": 0.027,
-        "close_today": 0.025,
-        "return_30d": -7.41,
+        "market_cap": 8894447,
+        "close_30d": 0.026,
+        "close_today": 0.022,
+        "return_30d": -15.38,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "PCT.SI": {
-        "market_cap": 1093831943,
-        "close_30d": 2.82,
-        "close_today": 1.54,
-        "return_30d": -45.39,
+        "market_cap": 958072659,
+        "close_30d": 2.47,
+        "close_today": 1.65,
+        "return_30d": -33.2,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BDA.SI": {
-        "market_cap": 31049200,
-        "close_30d": 0.37,
-        "close_today": 0.395,
-        "return_30d": 6.76,
+        "market_cap": 30210032,
+        "close_30d": 0.36,
+        "close_today": 0.39,
+        "return_30d": 8.33,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BCY.SI": {
         "market_cap": 98335036,
         "close_30d": 2.8,
-        "close_today": 2.3,
-        "return_30d": -17.86,
+        "close_today": 2.4,
+        "return_30d": -14.29,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4560,90 +4552,90 @@
         "exclusion_reason": null
       },
       "U77.SI": {
-        "market_cap": 49339736,
-        "close_30d": 0.145,
-        "close_today": 0.12,
-        "return_30d": -17.24,
+        "market_cap": 47298092,
+        "close_30d": 0.139,
+        "close_today": 0.119,
+        "return_30d": -14.39,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "XHV.SI": {
         "market_cap": 23847403,
         "close_30d": 0.125,
-        "close_today": 0.124,
-        "return_30d": -0.8,
+        "close_today": 0.119,
+        "return_30d": -4.8,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S69.SI": {
-        "market_cap": 47956621,
-        "close_30d": 0.053,
-        "close_today": 0.046,
-        "return_30d": -13.21,
+        "market_cap": 62434092,
+        "close_30d": 0.069,
+        "close_today": 0.06,
+        "return_30d": -13.04,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "S71.SI": {
-        "market_cap": 49122400,
-        "close_30d": 0.4,
-        "close_today": 0.3,
-        "return_30d": -25.0,
+        "market_cap": 47894340,
+        "close_30d": 0.39,
+        "close_today": 0.335,
+        "return_30d": -14.1,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "TKU.SI": {
         "market_cap": 58164608,
         "close_30d": 0.102,
-        "close_today": 0.074,
-        "return_30d": -27.45,
+        "close_today": 0.078,
+        "return_30d": -23.53,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "42F.SI": {
-        "market_cap": 38263733,
-        "close_30d": 0.022,
-        "close_today": 0.023,
-        "return_30d": 4.55,
+        "market_cap": 37049472,
+        "close_30d": 0.021,
+        "close_today": 0.025,
+        "return_30d": 19.05,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "5AB.SI": {
-        "market_cap": 52699902,
-        "close_30d": 0.17,
+        "market_cap": 56729894,
+        "close_30d": 0.183,
         "close_today": 0.178,
-        "return_30d": 4.71,
+        "return_30d": -2.73,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "CYW.SI": {
-        "market_cap": 20937712,
-        "close_30d": 0.088,
-        "close_today": 0.077,
-        "return_30d": -12.5,
+        "market_cap": 19034284,
+        "close_30d": 0.08,
+        "close_today": 0.079,
+        "return_30d": -1.25,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "558.SI": {
-        "market_cap": 2125403708,
-        "close_30d": 2.26,
-        "close_today": 1.64,
-        "return_30d": -27.43,
+        "market_cap": 1984337091,
+        "close_30d": 2.11,
+        "close_today": 1.74,
+        "return_30d": -17.54,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "BN2.SI": {
-        "market_cap": 392464739,
-        "close_30d": 0.96,
-        "close_today": 0.865,
-        "return_30d": -9.9,
+        "market_cap": 398597001,
+        "close_30d": 0.975,
+        "close_today": 0.885,
+        "return_30d": -9.23,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "V03.SI": {
-        "market_cap": 4405364884,
-        "close_30d": 15.33,
-        "close_today": 14.13,
-        "return_30d": -7.83,
+        "market_cap": 4316280532,
+        "close_30d": 15.02,
+        "close_today": 13.99,
+        "return_30d": -6.86,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
@@ -4656,38 +4648,38 @@
         "exclusion_reason": null
       },
       "T43.SI": {
-        "market_cap": 63861003,
-        "close_30d": 0.083,
+        "market_cap": 63539913,
+        "close_30d": 0.18,
         "close_today": 0.18,
-        "return_30d": 116.87,
+        "return_30d": 0.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "AIY.SI": {
-        "market_cap": 2452539432,
-        "close_30d": 8.0,
-        "close_today": 7.37,
-        "return_30d": -7.87,
+        "market_cap": 2400422969,
+        "close_30d": 7.83,
+        "close_today": 7.26,
+        "return_30d": -7.28,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "NXR.SI": {
-        "market_cap": 73157498,
-        "close_30d": 0.199,
-        "close_today": 0.195,
-        "return_30d": -2.01,
+        "market_cap": 73525124,
+        "close_30d": 0.2,
+        "close_today": 0.194,
+        "return_30d": -3.0,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
       "Y3D.SI": {
         "market_cap": 73929340,
         "close_30d": 0.033,
-        "close_today": 0.033,
-        "return_30d": 0.0,
+        "close_today": 0.034,
+        "return_30d": 3.03,
         "excluded_from_aggregate": false,
         "exclusion_reason": null
       },
-      "sector_median": -10.08
+      "sector_median": -8.23
     }
   }
 ]
