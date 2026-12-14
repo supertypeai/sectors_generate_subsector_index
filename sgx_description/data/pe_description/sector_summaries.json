@@ -2,9 +2,9 @@
   {
     "sector_name": "Consumer Non-Cyclicals",
     "company_count": 10,
-    "sector_pe_median": 9.39660435994017,
-    "sector_last_year_pe_median": 11.097070666041029,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 9.49837263783796,
+    "sector_last_year_pe_median": 11.224920064770872,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "lower",
     "below_sector_median_count": 4,
     "below_market_median_count": 7,
@@ -27,12 +27,12 @@
   {
     "sector_name": "Consumer Cyclicals",
     "company_count": 83,
-    "sector_pe_median": 10.7114842349149,
-    "sector_last_year_pe_median": 6.2925783195500244,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 11.2607911252141,
+    "sector_last_year_pe_median": 5.871673199166993,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 9,
-    "below_market_median_count": 12,
+    "below_market_median_count": 11,
     "undervalued_companies": [
       {
         "symbol": "5JK.SI",
@@ -52,9 +52,9 @@
   {
     "sector_name": "Transportation & Logistics",
     "company_count": 8,
-    "sector_pe_median": 17.1416535067651,
-    "sector_last_year_pe_median": 9.3826421153922,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 16.374116788679,
+    "sector_last_year_pe_median": 9.903899925273805,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 1,
     "below_market_median_count": 1,
@@ -77,12 +77,12 @@
   {
     "sector_name": "Healthcare",
     "company_count": 40,
-    "sector_pe_median": 22.1381447793486,
-    "sector_last_year_pe_median": 7.003361025341732,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 21.868167407605,
+    "sector_last_year_pe_median": 7.113165936567391,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 4,
-    "below_market_median_count": 2,
+    "below_market_median_count": 3,
     "undervalued_companies": [
       {
         "symbol": "ULG.SI",
@@ -101,13 +101,13 @@
   },
   {
     "sector_name": "Properties & Real Estate",
-    "company_count": 51,
-    "sector_pe_median": 12.11623663376975,
-    "sector_last_year_pe_median": 11.311663893723717,
-    "overall_pe_median": 12.53385177947085,
+    "company_count": 52,
+    "sector_pe_median": 11.7280210767487,
+    "sector_last_year_pe_median": 11.462885806469949,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 8,
-    "below_market_median_count": 9,
+    "below_market_median_count": 8,
     "undervalued_companies": [
       {
         "symbol": "C09.SI",
@@ -127,9 +127,9 @@
   {
     "sector_name": "Energy",
     "company_count": 23,
-    "sector_pe_median": 7.66008280104821,
-    "sector_last_year_pe_median": 7.485695217437892,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 7.9664861122933,
+    "sector_last_year_pe_median": 6.653951282557928,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 1,
     "below_market_median_count": 2,
@@ -152,9 +152,9 @@
   {
     "sector_name": "Utilities",
     "company_count": 13,
-    "sector_pe_median": 5.812805057383915,
-    "sector_last_year_pe_median": 0.01159135042877768,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 5.78970989547974,
+    "sector_last_year_pe_median": 0.06098083713519459,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 2,
     "below_market_median_count": 4,
@@ -176,10 +176,10 @@
   },
   {
     "sector_name": "Consumer Defensive",
-    "company_count": 30,
-    "sector_pe_median": 9.7641811774768,
-    "sector_last_year_pe_median": 6.0880855715178015,
-    "overall_pe_median": 12.53385177947085,
+    "company_count": 31,
+    "sector_pe_median": 9.34868411669853,
+    "sector_last_year_pe_median": 6.3138559260152824,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 4,
     "below_market_median_count": 6,
@@ -202,12 +202,12 @@
   {
     "sector_name": "Financial Services",
     "company_count": 29,
-    "sector_pe_median": 12.7534833480157,
-    "sector_last_year_pe_median": 11.657582746401648,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 13.1178685809583,
+    "sector_last_year_pe_median": 11.524359364800286,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 5,
-    "below_market_median_count": 4,
+    "below_market_median_count": 5,
     "undervalued_companies": [
       {
         "symbol": "S35.SI",
@@ -228,8 +228,8 @@
     "sector_name": "Communication Services",
     "company_count": 15,
     "sector_pe_median": 6.8692314416865,
-    "sector_last_year_pe_median": 11.57143823800005,
-    "overall_pe_median": 12.53385177947085,
+    "sector_last_year_pe_median": 11.756520482388973,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "lower",
     "below_sector_median_count": 0,
     "below_market_median_count": 1,
@@ -244,9 +244,9 @@
   {
     "sector_name": "Basic Materials",
     "company_count": 36,
-    "sector_pe_median": 9.68019537482836,
-    "sector_last_year_pe_median": 5.8062131140211815,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 9.46560976309249,
+    "sector_last_year_pe_median": 5.8809225435411605,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 3,
     "below_market_median_count": 4,
@@ -269,9 +269,9 @@
   {
     "sector_name": "Infrastructures",
     "company_count": 7,
-    "sector_pe_median": 17.97195242071255,
-    "sector_last_year_pe_median": 13.72607792904158,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 18.03800661055505,
+    "sector_last_year_pe_median": 13.45825878853669,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 3,
     "below_market_median_count": 1,
@@ -285,21 +285,21 @@
         "company_name": "ComfortDelGro Corp Ltd"
       },
       {
-        "symbol": "Z74.SI",
-        "company_name": "Singapore Telecommunications Ltd"
+        "symbol": "S58.SI",
+        "company_name": "SATS Ltd"
       }
     ],
     "excluded_symbols": []
   },
   {
     "sector_name": "REIT",
-    "company_count": 43,
-    "sector_pe_median": 12.5676442013898,
-    "sector_last_year_pe_median": 13.9390166808681,
-    "overall_pe_median": 12.53385177947085,
+    "company_count": 42,
+    "sector_pe_median": 12.2927028365732,
+    "sector_last_year_pe_median": 14.109962287775211,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "lower",
     "below_sector_median_count": 14,
-    "below_market_median_count": 14,
+    "below_market_median_count": 15,
     "undervalued_companies": [
       {
         "symbol": "MXNU.SI",
@@ -319,9 +319,9 @@
   {
     "sector_name": "Industrials",
     "company_count": 129,
-    "sector_pe_median": 12.313189416411351,
-    "sector_last_year_pe_median": 8.243656503426164,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 11.98629722152655,
+    "sector_last_year_pe_median": 8.232794462583545,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 11,
     "below_market_median_count": 11,
@@ -344,12 +344,12 @@
   {
     "sector_name": "Technology",
     "company_count": 59,
-    "sector_pe_median": 20.17790862603585,
-    "sector_last_year_pe_median": 4.960154700824128,
-    "overall_pe_median": 12.53385177947085,
+    "sector_pe_median": 19.4644468386104,
+    "sector_last_year_pe_median": 5.16469720802281,
+    "overall_pe_median": 12.2945266601834,
     "pe_status": "higher",
     "below_sector_median_count": 8,
-    "below_market_median_count": 4,
+    "below_market_median_count": 3,
     "undervalued_companies": [
       {
         "symbol": "PCT.SI",
